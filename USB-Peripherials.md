@@ -19,9 +19,10 @@ To Power USB Device like Keyboard etc.
 
 ## USB Hubs with Power Delivery (PD) pass-through
 To Power Tang Board + USB Devices like Keyboard etc.  
-[Vention TGDHB](https://www.vention.es/product.php?prod_id=194)  
-[Huasheng 1+3 Hub + selfmade Power Delivery](https://a.aliexpress.com/_EIidgjH) + USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps   
-Aukey CB-C64 + selfmade Power Delivery + USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps 
+* [Vention TGDHB](https://www.vention.es/product.php?prod_id=194)  
+* [Huasheng 1+3 Hub + selfmade Power Delivery](https://a.aliexpress.com/_EIidgjH) + USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps   
+* Aukey CB-C64 + selfmade Power Delivery + USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps 
+* [BENFEI USB C Hub 5in1](https://www.amazon.de/dp/B0CSYYKB97)
 
 ## Proven USB Joysticks
 | Type | Comment|BL616 (M0S)|Pi Pico|
