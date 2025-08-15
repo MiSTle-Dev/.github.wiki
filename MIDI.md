@@ -31,6 +31,19 @@ shields while the UART connector can be used to directly connect to
 the appropriate pins on the FPGA in setups where not physical MIDI is
 present.
 
+## Direct connection (without physical MIDI ports)
+
+The M5 MIDI device can also be connected directly with the TN20k or
+any other FPGA via its UART connector. This works with any setup and
+doesn't require physical MIDI connectors. This is still fully compatible
+with all cores supporting MIDI. The wiring is quite simple:
+
+![wiring](.assets/tn20k_m5_midi.png)
+
+This works e.g. with the MisteryShield20k-Lite:
+
+![Photo](.assets/tn20k_m5_midi.jpeg)
+
 # Usage for gaming/networking
 
 Due to the omnipresent MIDI interface on the Atari ST, it was also
