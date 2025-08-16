@@ -5,7 +5,7 @@ Although the DB9 port supports more than one button, the joysticks & games of th
 **DB9 Joystick (and Mouse) Port 1** is supported by all the cores by default.
 
 **DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
-**MiSTeryNano** and **C64 Nano** may support it in the future.
+
 
 
 ### Pin Assignments on the Tang Nano 20K
