@@ -1,3 +1,5 @@
+### Atari-Style Joysticks
+
 The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, a variant of the legendary Competition Pro.
 <img alt="Competition Pro" src="https://github.com/user-attachments/assets/da2493fe-cc92-4c29-911b-afacd37ed17c" />
 Although the DB9 port supports more than one button, the joysticks & games of the time, used only one fire button signal.
