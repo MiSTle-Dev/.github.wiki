@@ -2,7 +2,7 @@ The most authentic input device, for home computers of the 80's and early 90's, 
 
 Although the DB9 port supports more than one button, the joysticks & games of the time, used only one fire button signal.
 
-**DB9 Joystick (and Mouse) Port 1** is supported by all the cores by default.
+**DB9 Joystick (and Mouse) Port 1** is supported by all cores by default.
 
 **DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
 
