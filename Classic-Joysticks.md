@@ -8,7 +8,7 @@ Although the DB9 port supports more than one button, the joysticks & games of th
 
 
 
-### Pin Assignments on the Tang Nano 20K
+### Pin Assignments for the NanoMig on the Tang Nano 20K
 ![1000194396](https://github.com/user-attachments/assets/4053913e-583b-46f5-bef9-2945798e9717)
 
 ### How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield20K/RPiPico**
