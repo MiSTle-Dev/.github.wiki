@@ -1,13 +1,14 @@
 ### Atari-Style Joysticks
 
-The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, a variant of the legendary Competition Pro.
-<img alt="Competition Pro" src="https://github.com/user-attachments/assets/da2493fe-cc92-4c29-911b-afacd37ed17c" />
+The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, a variant of the legendary Competition Pro 5000.
+![Competition Pro 5000](https://github.com/user-attachments/assets/3a486ac1-68a8-4b78-b71b-85019565e0b9)
 Although the DB9 port supports more than one button, the joysticks & games of the time, used only one fire button signal.
 
 **DB9 Joystick (and Mouse) Port 1** is supported by all cores by default.
 
 **DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
 Other cores may follow...
+
 
 
 ### Pin Assignments for the NanoMig on the Tang Nano 20K
