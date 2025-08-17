@@ -1,10 +1,17 @@
 # Tang FPGA Board Setup
 
-| Board |Setup Outline|Power|
-|------|--------|-|
-|TN20k PI-Pico RP2040|![TN20k](\.assets/pico_tn20k.png)|Tang USB-C port|
-|TN20k M0S Dock BL616 µC|![TN20k](\.assets/m0s_dock_tn20k.png)|Tang USB-C port|
-|TN20k onboard BL616 µC|![TN20k](\.assets/tn20k_onboard_bl616.png)|Power Delivery pass-through USB Hub|
-|TC60k onboard BL616 µC|![TC60k](\.assets/console_usbhub_and_power_over_usb-a.png)|Power Delivery pass-through USB Hub|
-|TC60k PI-ZERO µC|![TC60k](\.assets/console60k_zero.png)|Console USB-C MCU port|
-|TC60k M0S Dock BL616 µC|![TC60k](\.assets/console60k_m0s.png)|Console USB-C MCU port|
+|Board|Setup Outline|Power|
+|-----|-------------|-----|
+|TN20k <br>PI-Pico RP2040   |<img src="./.assets/pico_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|TN20k <br>M0S Dock         |<img src="./.assets/m0s_dock_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|TN20k <br>onboard BL616 µC |<img src="./.assets/tn20k_onboard_bl616.png" alt="image" width="40%" height="auto">|Power Delivery pass-through USB Hub|
+|TC60k <br>onboard BL616 µC |<img src="./.assets/console_usbhub_and_power_over_usb-a.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
+|TC60k <br>PI-ZERO µC       |<img src="./.assets/console60k_zero.png" alt="image" width="50%" height="auto">|Console USB-C MCU port|
+|TC60k <br>M0S Dock BL616 µC|<img src="./.assets/console60k_m0s.png" alt="image" width="50%" height="auto">|Console USB-C MCU port|
+|TM 60k <br>M0S Dock        |<img src="./.assets/mega60k.png" alt="image" width="50%" height="auto"> |12V via USB-C Power Adapter or <br><br> USB-C MCU port <br> Power Delivery pass-through USB Hub|
+|TM 138k Pro <br><br>M0S Dock|<img src="./.assets/ds2_m0s_pmod_tm138kpro.png" alt="image" width="50%" height="auto">|12V via USB-C Power Adapter|
+|Primer 25k <br>M0S Dock    |<img src="./.assets/m0s_pmod_tp25k.jpg" alt="image" width="50%" height="auto">|USB-C MCU port|
+|Primer 20k <br>M0S Dock    |<img src="./.assets/primer20k.png" width="50%" height="auto">|USB-C MCU port|
+|TN9k <br>M0S Dock +<br> SDcard Rework|<img src="./.assets/tn9k.png" width="50%" height="auto">  <img src="./.assets/vic20_tn9k_rework.png" width="50%" height="auto">|USB-C MCU port|
+
+
