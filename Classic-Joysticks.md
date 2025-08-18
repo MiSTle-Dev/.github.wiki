@@ -1,6 +1,6 @@
 ### Atari-Style Joysticks
 
-The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, an Atari CX40 Joystick or a variant of the legendary Competition Pro 5000.
+The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, an **Atari CX40** Joystick or a variant of the legendary **Competition Pro 5000**.
 
 ![Atari-Style-Joysticks](https://github.com/user-attachments/assets/e9493479-737d-47f1-b5ec-535ddfa6d4fb)
 
