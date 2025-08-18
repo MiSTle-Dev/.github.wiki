@@ -6,6 +6,11 @@ The FPGA Companion will often run on an MCU with Wi-Fi capabilities. Since relea
 
 Currently, the [MiSTeryNano](https://github.com/MiSTle-Dev/misterynano), [C64Nano](https://github.com/vossstef/tang_nano_20k_c64), the [NanoApple2](https://github.com/vossstef/NanoApple2) and the [NanoMac](https://github.com/MiSTle-Dev/NanoMac) support the AT Wi-Fi modem by mapping it to a serial (rs232) interface of the retro machine. That way software that was commonly used for this kind of telephone dial-up-connectivity back in den days can now be used with these FPGA cores to dial into BBS's and alike via TCP/Wi-Fi today.
 
+# Supported MCU
+* PiPico (W)
+* M0S Dock
+* Tang Console 60k (need external I-PEX MHF4 connector Antenna)
+
 # AT Command Set
 
 * `athelp`: display a help page. May be more up-to-date than this Wiki page
