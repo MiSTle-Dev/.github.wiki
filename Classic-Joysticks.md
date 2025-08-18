@@ -10,15 +10,14 @@ Although the DB9 port supports more than one button, the joysticks & games of th
 
 **DB9 Joystick (and Mouse) Port 1** is supported by all **MiSTle** cores by default.
 
-
-
 **DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
 Other cores may follow...
 
-![MisteryShield Spare IO Pinheader](https://github.com/user-attachments/assets/1b78c795-1635-4397-9d49-1e0aa7ee3d45)
-
-### Pin Assignments for the NanoMig on the Tang Nano 20K
-![1000194396](https://github.com/user-attachments/assets/4053913e-583b-46f5-bef9-2945798e9717)
+![MisteryShield Spare IO Pinheader](https://github.com/user-attachments/assets/501d418e-9ccc-4eec-bd1b-896ae326596d)
 
 ### How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield20K/RPiPico**
 ![1000194397](https://github.com/user-attachments/assets/823c2368-2c66-47bd-a25a-c9cf9c30b38f)
+
+
+### Pin Assignments for the NanoMig on the Tang Nano 20K
+![1000194396](https://github.com/user-attachments/assets/4053913e-583b-46f5-bef9-2945798e9717)
