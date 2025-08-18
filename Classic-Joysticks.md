@@ -6,6 +6,9 @@ The most authentic input device, for home computers of the 80's and early 90's, 
 
 Although the DB9 port supports more than one button, the joysticks & games of the time, used only one fire button signal line.
 
+![ATARI-controller-pinout](https://github.com/user-attachments/assets/bf172d8d-e9c6-4d14-af1f-2e565cc58d64)
+
+
 **DB9 Joystick (and Mouse) Port 1** is supported by all **MiSTle** cores by default.
 
 **DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
