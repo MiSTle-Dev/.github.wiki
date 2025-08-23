@@ -6,7 +6,9 @@ The original standard supported only 5 digital signals (up/down/left/right/fire)
 Spare pins on the DB9 port were later used for more buttons, paddles, lightguns etc.
 But the basic 5 input signals stayed the same.
 
-### Home Computers and Consoles that came with the Atari-Joystick-Port
+### Home Computers and Consoles 
+
+that came with the Atari-Joystick-Port
 
 * Atari 2600/400/800/2800/5200/7800
 
