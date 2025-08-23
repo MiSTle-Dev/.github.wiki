@@ -10,7 +10,7 @@
 |TC60k <br>M0S Dock BL616 µC|<img src="./.assets/console60k_m0s.png" alt="image" width="50%" height="auto">|Console USB-C MCU port|
 |TM 60k <br>M0S Dock        |<img src="./.assets/mega60k.png" alt="image" width="50%" height="auto"> |12V via USB-C Power Adapter or <br><br> USB-C MCU port <br> Power Delivery pass-through USB Hub|
 |TM 138k Pro <br><br>M0S Dock|<img src="./.assets/ds2_m0s_pmod_tm138kpro.png" alt="image" width="50%" height="auto">|12V via USB-C Power Adapter|
-|Primer 25k <br>M0S Dock    |<img src="./.assets/m0s_pmod_tp25k.jpg" alt="image" width="50%" height="auto">|USB-C MCU port|
+|Primer 25k<br><br>M0S Dock<br>Pi-Zero<br>PiPico|<img src="./.assets/tp25k_pmod.png" alt="image" width="50%" height="auto">|USB-C MCU port|
 |Primer 20k <br>M0S Dock    |<img src="./.assets/primer20k.png" width="50%" height="auto">|USB-C MCU port|
 |TN9k <br>M0S Dock +<br> SDcard Rework|<img src="./.assets/tn9k.png" width="50%" height="auto">  <img src="./.assets/vic20_tn9k_rework.png" width="50%" height="auto">|USB-C MCU port|
 
