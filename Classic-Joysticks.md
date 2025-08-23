@@ -1,12 +1,48 @@
 ### Atari-Style Joysticks
 
+The Atari-Joystick-Port was introduced with the Atari 2600 Console in 1977.
+The original standard supported only 5 digital signals (up/down/left/right/fire).
+
+Spare pins on the DB9 port were later used for more buttons, paddles, lightguns etc.
+But the basic 5 input signals stayed the same.
+
+### Home Computers and Consoles that came with the Atari-Joystick-Port
+
+Atari 2600/400/800/2800/5200/7800
+
+Atari ST Series (260/520/1040/Mega ST/TT030/Falcon030)
+
+Sega Master System/Genesis/Mega Drive/SG-1000
+
+ColecoVision
+
+Neo Geo (AES/MVS)
+
+Commodore VIC20/C64/C128
+
+Commodore Amiga Series (1000/500/2000/3000/600/1200/4000/CDTV/CD32)
+
+MSX-Plattform 
+
+Amstrad CPC
+
+ZX Spectrum (with adapter)
+
+Apple II/II+/IIc/IIe (with adapter)
+
+### Joysticks
+
 The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, an **Atari CX40** Joystick or a variant of the legendary **Competition Pro 5000**.
 
 ![Atari-Style-Joysticks](https://github.com/user-attachments/assets/e9493479-737d-47f1-b5ec-535ddfa6d4fb)
 
+### Controller Pinout
+
 Although the DB9 port supports more than one button, the joysticks & games of the time, used only one (FIRE1).
 
 ![ATARI-controller-pinout](https://github.com/user-attachments/assets/6c572906-6337-4eff-bb09-235e4d9b8e71)
+
+### Support by MiSTle
 
 **DB9 Joystick (and Mouse) Port 1** is supported by all **MiSTle** cores by default.
 
