@@ -8,27 +8,27 @@ But the basic 5 input signals stayed the same.
 
 ### Home Computers and Consoles that came with the Atari-Joystick-Port
 
-Atari 2600/400/800/2800/5200/7800
+* Atari 2600/400/800/2800/5200/7800
 
-Atari ST Series (260/520/1040/Mega ST/TT030/Falcon030)
+* Atari ST Series (260/520/1040/Mega ST/TT030/Falcon030)
 
-Sega Master System/Genesis/Mega Drive/SG-1000
+* Sega Master System/Genesis/Mega Drive/SG-1000
 
-ColecoVision
+* ColecoVision
 
-Neo Geo (AES/MVS)
+* Neo Geo (AES/MVS)
 
-Commodore VIC20/C64/C128
+* Commodore VIC20/C64/C128
 
-Commodore Amiga Series (1000/500/2000/3000/600/1200/4000/CDTV/CD32)
+* Commodore Amiga Series (1000/500/2000/3000/600/1200/4000/CDTV/CD32)
 
-MSX-Plattform 
+* MSX-Plattform 
 
-Amstrad CPC
+* Amstrad CPC
 
-ZX Spectrum (with adapter)
+* ZX Spectrum (with adapter)
 
-Apple II/II+/IIc/IIe (with adapter)
+* Apple II/II+/IIc/IIe (with adapter)
 
 ### Joysticks
 
