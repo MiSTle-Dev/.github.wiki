@@ -24,7 +24,7 @@ that came with the Atari-Joystick-Port
 
 * Commodore Amiga Series (1000/500/2000/3000/600/1200/4000/CDTV/CD32)
 
-* MSX-Plattform 
+* MSX-Platform 
 
 * Amstrad CPC
 
