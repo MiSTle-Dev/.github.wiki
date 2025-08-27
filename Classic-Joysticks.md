@@ -1,4 +1,4 @@
-### Atari-Style Joysticks
+### Atari-Joystick-Port
 
 The Atari-Joystick-Port was introduced with the Atari 2600 Console in 1977.
 The original standard supported only 5 digital signals (up/down/left/right/fire).
@@ -32,7 +32,7 @@ that came with the Atari-Joystick-Port
 
 * Apple II/II+/IIc/IIe (with adapter)
 
-### Joysticks
+### Atari-Style Joysticks
 
 The most authentic input device, for home computers of the 80's and early 90's, might be the Atari-Style Joystick. Many of us had, or still have, an **Atari CX40** Joystick or a variant of the legendary **Competition Pro 5000**.
 
