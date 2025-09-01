@@ -19,6 +19,8 @@ Old CONSOLE <img width="575" height="492" alt="boot_button" src="https://github.
 
 New CONSOLE 32001**C** <img width="575" height="492" alt="console_new_boot" src="https://github.com/user-attachments/assets/0ce4905b-abd1-4a5b-ad87-ed0841b70015" />
 
+TANG PRIMER 25k <img width="1600" height="739" alt="tp25k_program" src="https://github.com/user-attachments/assets/56e100fe-c2bd-4466-946b-19588b42d940" />
+
 3. Flash Process:
    - Refresh COM ports → Select Port/SN → **Download**
    - Confirm success screen:
