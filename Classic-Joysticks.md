@@ -63,4 +63,4 @@ How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield2
 ### Pin Assignments 
 
 for the NanoMig on the Tang Nano 20K
-![1000194396](https://github.com/user-attachments/assets/4053913e-583b-46f5-bef9-2945798e9717)
+![SPARE IO for  2nd DB9 JOYSTICK B](https://github.com/user-attachments/assets/95c748db-59cf-4562-9040-00c8ce83bde5)
