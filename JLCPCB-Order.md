@@ -1,22 +1,20 @@
-# Ordering from JLCPCB
-
 Setting up a MiSTle project usually requires several hardware
 components to be wired together and used in conjunction. The typical
 setup consists of a Microcontroller based components like the
 Raspberry Pi Pico and an FPGA board like the Tang Nano 20k. Both can
 be connected using breadboards and jumper wires. The details are
-usually explained in the FPGA Companion repository for for the
-different microcontrollers like e.g.  the [Raspberry Pi
-Pico](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/rp2040).
+usually explained in the FPGA Companion repository for the
+different microcontrollers like e.g. the [Raspberry Pi
+Pico](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/rp2040#example-wiring).
 However, these setups can be somewhat unreliable and once they get
-more complex they get difficult to maintain.
+more complex, they get difficult to maintain.
 
 To solve that problem, the MiSTle project provides designs for various
 several hardware setups. These setups are usually built around a custom
-printed curcuit board (PCB) which is to be populated with electronic
+printed circuit board (PCB) which is to be populated with electronic
 components as well as connectors to connect the aforementioned
 Raspberry Pi Pico, Tang Nano 20k and similar. Some designs try to
-avoid these seperate boards and try to combine as many components
+avoid these separate boards and try to combine as many components
 onto the board as possible.
 
 ## Schematics
@@ -34,14 +32,14 @@ KiCad just to read them.
 ## PCB Layouts
 
 PCB layouts describe the actual design/layout of the printed
-curcuit board. The PCB layout is derived from the schematic
-and converts the human readable schematic into a functional
+Circuit board. The PCB layout is derived from the schematic
+and converts the human-readable schematic into a functional
 hardware design.
 
 # Building a MiSTle hardware design
 
 If you want to build one of the designs yourself then you
-have bascially two choices:
+have basically two choices:
 
   a) Have only the PCB manufactured and do all the soldering
   and assembly yourself my hand
@@ -53,12 +51,12 @@ pitched SMD components like microcontrollers and FPGAs
 directly. This approach is thus mainly suited for simple
 carrier boards and the MiSTle shields.
 
-The later approach has been historically very expensive and the
+The latter approach has been historically very expensive, and the
 automated production of low quantities and especially single
-prototypes was not an option for hobbyists. This has changed with the
+prototypes were not an option for hobbyists. This has changed with the
 arrival of manufacturers like e.g. [JLCPCB](https://jlcpcb.com/) and
 [PCBWay](https://www.pcbway.com/). These bring the cost of getting low
 volumes produced into areas a hobbyist and a small business can with.
 
 Getting from KiCad design data to the final product being shipped
-requires several steps which will be described here.
+requires several steps, which will be described here.
