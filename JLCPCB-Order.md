@@ -23,11 +23,13 @@ onto the board as possible.
 
 The details for most of the custom hardware designs can be found
 in the [MiSTle Boards Repository](https://github.com/MiSTle-Dev/Boards).
-They are all designed using (KiCad)[https://www.kicad.org/] and come
+They are all designed using [KiCad](https://www.kicad.org/) and come
 at least with a schematic of the design. The schematics by themselves
 are the documentation of the hardware. Usually these schematics
 are also available in PDF format so you don't have to install
 KiCad just to read them.
+
+![Example schematic](https://github.com/MiSTle-Dev/Boards/blob/main/misteryshield20k/schematic.png)
 
 ## PCB Layouts
 
@@ -35,6 +37,8 @@ PCB layouts describe the actual design/layout of the printed
 curcuit board. The PCB layout is derived from the schematic
 and converts the human readable schematic into a functional
 hardware design.
+
+![Example schematic](https://github.com/MiSTle-Dev/Boards/blob/main/misteryshield20k/schematic.png)
 
 # Building a MiSTle hardware design
 
