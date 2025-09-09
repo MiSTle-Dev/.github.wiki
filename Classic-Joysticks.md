@@ -42,7 +42,7 @@ The most authentic input device, for home computers of the 80's and early 90's, 
 
 ### Controller Pinout
 
-Although the DB9 port supports more than one button, the joysticks & games of the time, used only one (FIRE1).
+Although the DB9 port supports more than one button, most joysticks & games of the time, used only one (FIRE1).
 
 ![ATARI-controller-pinout](https://github.com/user-attachments/assets/6c572906-6337-4eff-bb09-235e4d9b8e71)
 
