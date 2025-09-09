@@ -12,6 +12,8 @@ that came with the Atari-Joystick-Port
 
 * Atari 2600/400/800/2800/5200/7800
 
+* Atari XL Series 600/800/1200/1400/1600
+
 * Atari ST Series (260/520/1040/Mega ST/TT030/Falcon030)
 
 * Sega Master System/Genesis/Mega Drive/SG-1000
