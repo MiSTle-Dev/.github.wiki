@@ -38,8 +38,6 @@ curcuit board. The PCB layout is derived from the schematic
 and converts the human readable schematic into a functional
 hardware design.
 
-![Example schematic](https://github.com/MiSTle-Dev/Boards/blob/main/misteryshield20k/schematic.png)
-
 # Building a MiSTle hardware design
 
 If you want to build one of the designs yourself then you
