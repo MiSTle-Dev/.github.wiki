@@ -55,9 +55,8 @@ to look like:
 If you want to build one of the designs yourself then you
 have basically two choices:
 
-  a) Have only the PCB manufactured and do all the soldering
-  and assembly yourself my hand
-  b) Have the whole device manufactured
+  1. Have only the PCB manufactured and do all the soldering and assembly yourself my hand
+  2. Have the whole device manufactured
 
 The first is usually significantly cheaper but requires
 some soldering skills, especially when dealing with fine
@@ -84,7 +83,7 @@ and hit the "Add gerber files" button.
 ![Upload button](.assets/jlcpcb_upload.png)
 
 We provide the necessary
-files for each device usually in a directory named ```production```
+files for each device, usually in a directory named ```production```
 or ```jlcpcb```. Upload the
 [```ZIP```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/gerber.zip)
 file from this directory.
@@ -92,10 +91,10 @@ file from this directory.
 After a few seconds, the JLCPCB site will display a rendering of the
 PCB:
 
-![Uploaded pcb](.assets/jlcpcb_uploaded_pcb.png)
+![Uploaded PCB](.assets/jlcpcb_uploaded_pcb.png)
 
 There are plenty of further things to adjust on that page. You can leave all
 of this as it is as the defaults are usually fine for all of our projects.
 
-Still you may experiment with this and you may e.g. change the PCB color
+Still you may experiment with this, and you may e.g. change the PCB color
 to your taste.
