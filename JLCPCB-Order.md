@@ -27,7 +27,10 @@ are the documentation of the hardware. Usually these schematics
 are also available in PDF format so you don't have to install
 KiCad just to read them.
 
-![Example schematic](https://github.com/MiSTle-Dev/Boards/blob/main/misteryshield20k/schematic.png)
+The following is an [example schematic](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
+as displayed inside KiCad.
+
+![Example schematic](.assets/jlcpcb_schematic.png)
 
 ## PCB Layouts
 
@@ -35,6 +38,17 @@ PCB layouts describe the actual design/layout of the printed
 Circuit board. The PCB layout is derived from the schematic
 and converts the human-readable schematic into a functional
 hardware design.
+
+Inside KiCad the PCB layout looks like this:
+
+![Example layout](.assets/jlcpcb_pcb.png)
+
+KiCad has the ability to render the final device in a 3d
+view. This is quite helpful to prepare production as it
+gives an indication how the final device is supposed
+to look like:
+
+![Example render](.assets/jlcpcb_kicad_render.jpg)
 
 # Building a MiSTle hardware design
 
@@ -60,3 +74,28 @@ volumes produced into areas a hobbyist and a small business can with.
 
 Getting from KiCad design data to the final product being shipped
 requires several steps, which will be described here.
+
+# Uploading the PCB gerber data
+
+In both cases, the PCB itself needs to be produced, first. In order
+to do this, point your browser to [www.JLCPCB.com](www.JLCPCB.com)
+and hit the "Add gerber files" button.
+
+![Upload button](.assets/jlcpcb_upload.png)
+
+We provide the necessary
+files for each device usually in a directory named ```production```
+or ```jlcpcb```. Upload the
+[```ZIP```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/gerber.zip)
+file from this directory.
+
+After a few seconds, the JLCPCB site will display a rendering of the
+PCB:
+
+![Uploaded pcb](.assets/jlcpcb_uploaded_pcb.png)
+
+There are plenty of further things to adjust on that page. You can leave all
+of this as it is as the defaults are usually fine for all of our projects.
+
+Still you may experiment with this and you may e.g. change the PCB color
+to your taste.
