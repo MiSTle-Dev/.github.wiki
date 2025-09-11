@@ -17,7 +17,7 @@ Raspberry Pi Pico, Tang Nano 20k and similar. Some designs try to
 avoid these separate boards and try to combine as many components
 onto the board as possible.
 
-In the following example we'll have the [M0S PMOD
+In the following example, we'll have the [M0S PMOD
 adapter](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
 produced. You can try this at no cost if you avoid to actually place
 an order in the final steps.
@@ -112,7 +112,7 @@ as described below.
 
 ## Production of a fully assembled board
 
-To continue with production you first need to enable assembly:
+To continue with production, you first need to enable assembly:
 
 ![Enable assembly](.assets/jlcpcb_enable_assembly.png)
 
@@ -128,11 +128,11 @@ As you can see in the
 [```bom.csv```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/bom.csv)
 some or even all entries have an entry in the ```LCSC Part #```
 column. This entry tells JLCPCB which exact component to use. If a
-part has no entry in this column then JLCPCB will try to autmatically
+part has no entry in this column, then JLCPCB will try to automatically
 select the parts. This has the advantage that this may be able to
-choose parts which are available in stock. The disavantage is that the
-selected part may be the wrong one.  You thus need to inspect the the
-selected parts carefully in the next step. In our little example the parts
+choose parts which are available in stock. The disadvantage is that the
+selected part may be the wrong one.  You thus need to inspect the
+selected parts carefully in the next step. In our little example, the parts
 C1, C2, D2, R1, R2, R3 and U1 will automatically be selected.
 
 ![Upload BOM and CPL](.assets/jlcpcb_bom_and_cpl.png)
@@ -140,7 +140,7 @@ C1, C2, D2, R1, R2, R3 and U1 will automatically be selected.
 Click on "Process BOM and CPL" to proceed,
 
 You'll now be presented a list of all parts incl. those that have been
-automatically selected although they are not selected, yet. You need
+automatically selected, although they are not selected, yet. You need
 to verify those parts for being the correct type and select them
 manually in the rightmost column.
 
@@ -148,9 +148,9 @@ manually in the rightmost column.
 
 Again, click "NEXT".
 
-You'll now presented with a 3D view of the final device.
+You'll now be presented with a 3D view of the final device.
 
-![Complete device](.assets/jlcpcb_complete_device.png)
+![Complete device](.assets/jlcpcb_complete_board.png)
 
 You can compare this to the 3D view we've initially generated using
 KiCad. This allows you to compare what we intended to build using
@@ -168,15 +168,15 @@ parts inventory.
 
 ## Are the parts located in the right spot?
 
-The white labels on the PCB depiced come from our PCB design as we
+The white labels on the PCB depicted come from our PCB design as we
 designed it in KiCad. The red and purple labels come from JLCPCB. The
 red labels will tell you what JLCPCB thinks the parts is. It should
 match the white label on the PCB. If the part is not in the correct
 location you might drag it around until it fits nicely.
 
 We have prepared the data to contain the correct positions in the
-files provided by us. However, the parts database on JLCPCBs side is
-contantly being updated and their reference locations may have changed
+files provided by us. However, the parts' database on JLCPCBs side is
+constantly being updated, and their reference locations may have changed
 requiring you to manually update the location now. Or you may fix and
 update the locations in KiCad and send us the updated data, so
 everyone can benefit from this.
@@ -185,28 +185,28 @@ everyone can benefit from this.
 
 Even more important is the correct orientation of many parts. Parts
 like ICs, diodes and certain capacitors can be mounted in several
-orientations. Usually only one orientation is correvt and having parts
+orientations. Usually only one orientation is correct and having parts
 oriented in the wrong order will most likely cause the device to not
 work or even damage the parts once the device is supplied with power.
 
 So you need to check carefully that the white PCB marks and the purple
 marks by JLCPCB match. This may need some experience. E.g. KiCad
-usually marks pin 1 of chip packages like U1 in our example with a
-white marker line.  JLCPCB marks pin 1 with a puple dot. This dot thus
-needs to match the white marker line. If it doesn't you can rotate the
+usually marks pin 1 of chip packages, like U1 in our example, with a
+white marker line.  JLCPCB marks pin 1 with a purple dot. This dot thus
+needs to match the white marker line. If it doesn't, you can rotate the
 part in the 3d view.
 
 Other parts to take care of are diodes like D1 and D2 in our
 example. On the KiCad PCB the markings for the diodes are open
-squares. The open end marks the so called anode of a diode, the closed
-end marks the cathode. JLCPCB marks the anode with a (+) sign and the
-cathode with a (-) sign. The puple + should thus facing the open side
+squares. The open end marks the so-called anode of a diode, the closed
+end marks the cathode. JLCPCB marks the anode with a (+) sign, and the
+cathode with a (-) sign. The purple + should thus facing the open side
 of the square and the - sign the closed side. Again, you can fix this
 by rotating the part in the 3d preview.
 
 Other parts to care for are polarized capacitors. The capacitors in
 our example are not polarized and their orientation thus doesn't
-matter. Also the polarity of the resistors (R1, R2 and R3) and the
+matter. Also, the polarity of the resistors (R1, R2 and R3) and the
 inductor (L1) doesn't matter.
 
 If you are satisfied, then click "NEXT". You can now save the device to the cart and proceed with checkout.
@@ -220,4 +220,4 @@ itself back from JLCPCB, the extra handling fees collected by DHL were
 not compensated.
 
 This seems to work more reliable with the cheaper shipment options. If
-in doubt open the chat windows at JLCPCB and ask for help.
+in doubt, open the chat windows at JLCPCB and ask for help.
