@@ -17,6 +17,11 @@ Raspberry Pi Pico, Tang Nano 20k and similar. Some designs try to
 avoid these separate boards and try to combine as many components
 onto the board as possible.
 
+In the following example we'll have the [M0S PMOD
+adapter](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
+produced. You can try this at no cost if you avoid to actually place
+an order in the final steps.
+
 ## Schematics
 
 The details for most of the custom hardware designs can be found
@@ -25,10 +30,10 @@ They are all designed using [KiCad](https://www.kicad.org/) and come
 at least with a schematic of the design. The schematics by themselves
 are the documentation of the hardware. Usually these schematics
 are also available in PDF format so you don't have to install
-KiCad just to read them.
+KiCad just to take a closer look at them.
 
-The following is an [example schematic](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
-as displayed inside KiCad.
+The following is how the [example schematic](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
+is displayed inside KiCad.
 
 ![Example schematic](.assets/jlcpcb_schematic.png)
 
@@ -43,14 +48,16 @@ Inside KiCad the PCB layout looks like this:
 
 ![Example layout](.assets/jlcpcb_pcb.png)
 
-KiCad has the ability to render the final device in a 3d
-view. This is quite helpful to prepare production as it
-gives an indication how the final device is supposed
-to look like:
+This is also often provide as a PDF for you to have a look
+without needing to install KiCad.
+
+KiCad also has the ability to render the final device in a 3D
+view. This is quite helpful to prepare production as it gives an
+indication how the final device is supposed to look like:
 
 ![Example render](.assets/jlcpcb_kicad_render.jpg)
 
-# Building a MiSTle hardware design
+# Production through JLCPCB
 
 If you want to build one of the designs yourself then you
 have basically two choices:
@@ -74,7 +81,7 @@ volumes produced into areas a hobbyist and a small business can with.
 Getting from KiCad design data to the final product being shipped
 requires several steps, which will be described here.
 
-# Uploading the PCB gerber data
+## PCB Production 
 
 In both cases, the PCB itself needs to be produced, first. In order
 to do this, point your browser to [www.JLCPCB.com](www.JLCPCB.com)
@@ -85,7 +92,7 @@ and hit the "Add gerber files" button.
 We provide the necessary
 files for each device, usually in a directory named ```production```
 or ```jlcpcb```. Upload the
-[```ZIP```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/gerber.zip)
+[```ZIP``` for the example](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/gerber.zip)
 file from this directory.
 
 After a few seconds, the JLCPCB site will display a rendering of the
@@ -98,3 +105,119 @@ of this as it is as the defaults are usually fine for all of our projects.
 
 Still you may experiment with this, and you may e.g. change the PCB color
 to your taste.
+
+If you are only going to have the unpopulated PCB produced, then you are
+now done. You can click on "SAVE TO CART" and order the PCB. Otherwise continue
+as described below.
+
+## Production of a fully assembled board
+
+To continue with production you first need to enable assembly:
+
+![Enable assembly](.assets/jlcpcb_enable_assembly.png)
+
+The "SAVE TO CART" button has now become a "NEXT" button. Click it to proceed. You will again be shown
+the empty PCB. Once more, click NEXT to proceed.
+
+You'll now have to upload the Bill Of Materials (BOM) and the Component Locations (CPL). Both
+are also provided in the ```production``` or ```jlcpcb``` directory. The BOM contains the information which
+parts are to be populated on the PCB and the CPL file contains their exact locations on the PCB. Upload
+the files [```bom.csv```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/bom.csv) as the BOM and [```positions.csv```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/positions.csv) as the CPL.
+
+As you can see in the
+[```bom.csv```](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/bom.csv)
+some or even all entries have an entry in the ```LCSC Part #```
+column. This entry tells JLCPCB which exact component to use. If a
+part has no entry in this column then JLCPCB will try to autmatically
+select the parts. This has the advantage that this may be able to
+choose parts which are available in stock. The disavantage is that the
+selected part may be the wrong one.  You thus need to inspect the the
+selected parts carefully in the next step. In our little example the parts
+C1, C2, D2, R1, R2, R3 and U1 will automatically be selected.
+
+![Upload BOM and CPL](.assets/jlcpcb_bom_and_cpl.png)
+
+Click on "Process BOM and CPL" to proceed,
+
+You'll now be presented a list of all parts incl. those that have been
+automatically selected although they are not selected, yet. You need
+to verify those parts for being the correct type and select them
+manually in the rightmost column.
+
+![Select parts](.assets/jlcpcb_select_parts.png)
+
+Again, click "NEXT".
+
+You'll now presented with a 3D view of the final device.
+
+![Complete device](.assets/jlcpcb_complete_device.png)
+
+You can compare this to the 3D view we've initially generated using
+KiCad. This allows you to compare what we intended to build using
+KiCad with what JLCPCB thinks is going to be built.
+
+There are a few things you should check here:
+
+## Are the selected parts using the correct package?
+
+You can see the parts provided by JLCPCB being displayed on top of
+the PCB as you just uploaded it. Make sure that the parts fit nicely
+onto the exposed solder footprints on the PCB. If these don't match, then
+go back to the previous view and select a matching device from JLCPCBs
+parts inventory.
+
+## Are the parts located in the right spot?
+
+The white labels on the PCB depiced come from our PCB design as we
+designed it in KiCad. The red and purple labels come from JLCPCB. The
+red labels will tell you what JLCPCB thinks the parts is. It should
+match the white label on the PCB. If the part is not in the correct
+location you might drag it around until it fits nicely.
+
+We have prepared the data to contain the correct positions in the
+files provided by us. However, the parts database on JLCPCBs side is
+contantly being updated and their reference locations may have changed
+requiring you to manually update the location now. Or you may fix and
+update the locations in KiCad and send us the updated data, so
+everyone can benefit from this.
+
+## Are the parts oriented correctly?
+
+Even more important is the correct orientation of many parts. Parts
+like ICs, diodes and certain capacitors can be mounted in several
+orientations. Usually only one orientation is correvt and having parts
+oriented in the wrong order will most likely cause the device to not
+work or even damage the parts once the device is supplied with power.
+
+So you need to check carefully that the white PCB marks and the purple
+marks by JLCPCB match. This may need some experience. E.g. KiCad
+usually marks pin 1 of chip packages like U1 in our example with a
+white marker line.  JLCPCB marks pin 1 with a puple dot. This dot thus
+needs to match the white marker line. If it doesn't you can rotate the
+part in the 3d view.
+
+Other parts to take care of are diodes like D1 and D2 in our
+example. On the KiCad PCB the markings for the diodes are open
+squares. The open end marks the so called anode of a diode, the closed
+end marks the cathode. JLCPCB marks the anode with a (+) sign and the
+cathode with a (-) sign. The puple + should thus facing the open side
+of the square and the - sign the closed side. Again, you can fix this
+by rotating the part in the 3d preview.
+
+Other parts to care for are polarized capacitors. The capacitors in
+our example are not polarized and their orientation thus doesn't
+matter. Also the polarity of the resistors (R1, R2 and R3) and the
+inductor (L1) doesn't matter.
+
+If you are satisfied, then click "NEXT". You can now save the device to the cart and proceed with checkout.
+
+# Shipping and taxes
+
+JLCPCB gives you various options for shipment and taxes. This has
+failed for me with DHL several times and I ended up paying taxes two
+times, one to JLCPCB and once to DHL. While I was able to get the tax
+itself back from JLCPCB, the extra handling fees collected by DHL were
+not compensated.
+
+This seems to work more reliable with the cheaper shipment options. If
+in doubt open the chat windows at JLCPCB and ask for help.
