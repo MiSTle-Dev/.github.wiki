@@ -1,6 +1,6 @@
 Setting up a MiSTle project usually requires several hardware
 components to be wired together and used in conjunction. The typical
-setup consists of a Microcontroller based components like the
+setup consists of a Microcontroller based component like the
 Raspberry Pi Pico and an FPGA board like the Tang Nano 20k. Both can
 be connected using breadboards and jumper wires. The details are
 usually explained in the FPGA Companion repository for the
@@ -29,11 +29,11 @@ in the [MiSTle Boards Repository](https://github.com/MiSTle-Dev/Boards).
 They are all designed using [KiCad](https://www.kicad.org/) and come
 at least with a schematic of the design. The schematics by themselves
 are the documentation of the hardware. Usually these schematics
-are also available in PDF format so you don't have to install
+are also available in [PDF format](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/m0s_pmod_schematic.pdf) so you don't have to install
 KiCad just to take a closer look at them.
 
 The following is how the [example schematic](https://github.com/MiSTle-Dev/Boards/tree/main/m0s_pmod)
-is displayed inside KiCad.
+is being displayed inside KiCad.
 
 ![Example schematic](.assets/jlcpcb_schematic.png)
 
@@ -48,8 +48,7 @@ Inside KiCad the PCB layout looks like this:
 
 ![Example layout](.assets/jlcpcb_pcb.png)
 
-This is also often provide as a PDF for you to have a look
-without needing to install KiCad.
+This is often also provided as a [PDF file](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/m0s_pmod_pcb.pdf) allowing to have a closer look without having to install KiCad.
 
 KiCad also has the ability to render the final device in a 3D
 view. This is quite helpful to prepare production as it gives an
@@ -75,17 +74,17 @@ The latter approach has been historically very expensive, and the
 automated production of low quantities and especially single
 prototypes were not an option for hobbyists. This has changed with the
 arrival of manufacturers like e.g. [JLCPCB](https://jlcpcb.com/) and
-[PCBWay](https://www.pcbway.com/). These bring the cost of getting low
-volumes produced into areas a hobbyist and a small business can with.
+[PCBWay](https://www.pcbway.com/). These bring the cost of low
+volumes into areas a hobbyist and a small business can deal with.
 
 Getting from KiCad design data to the final product being shipped
-requires several steps, which will be described here.
+requires several steps. These will be described here.
 
 ## PCB Production 
 
 In both cases, the PCB itself needs to be produced, first. In order
 to do this, point your browser to [www.JLCPCB.com](www.JLCPCB.com)
-and hit the "Add gerber files" button.
+and hit the "Add gerber file" button.
 
 ![Upload button](.assets/jlcpcb_upload.png)
 
@@ -103,7 +102,7 @@ PCB:
 There are plenty of further things to adjust on that page. You can leave all
 of this as it is as the defaults are usually fine for all of our projects.
 
-Still you may experiment with this, and you may e.g. change the PCB color
+You may still experiment with these, and you may e.g. change the PCB color
 to your taste.
 
 If you are only going to have the unpopulated PCB produced, then you are
