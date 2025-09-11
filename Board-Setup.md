@@ -1,5 +1,8 @@
 # Tang FPGA Board Setup
 
+MiSTle is meant to be a framework supporting various different physical setups. This page shows some of
+them ranging from simple and cheap breadboard setups to complex, more powerful and expensive setups.
+
 |Board|Setup Outline|Power|
 |-----|-------------|-----|
 |TN20k <br>PI-Pico RP2040   |<img src="./.assets/pico_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
