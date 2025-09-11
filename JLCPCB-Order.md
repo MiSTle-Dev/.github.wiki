@@ -220,3 +220,8 @@ not compensated.
 
 This seems to work more reliable with the cheaper shipment options. If
 in doubt, open the chat windows at JLCPCB and ask for help.
+
+After a few days the finished devices should arrive. It always amazes
+me how accurate the 3D previews were ...
+
+![Real device](.assets/jlcpcb_real_device.jpg)
