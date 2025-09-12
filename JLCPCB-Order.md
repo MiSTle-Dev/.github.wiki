@@ -58,10 +58,11 @@ indication how the final device is supposed to look like:
 
 # Production through JLCPCB
 
+
 If you want to build one of the designs yourself then you
 have basically two choices:
 
-  1. Have only the PCB manufactured and do all the soldering and assembly yourself my hand
+  1. Have only the PCB manufactured and do all the soldering and assembly yourself
   2. Have the whole device manufactured
 
 The first is usually significantly cheaper but requires
@@ -90,7 +91,21 @@ and hit the "Add gerber file" button.
 
 We provide the necessary
 files for each device, usually in a directory named ```production```
-or ```jlcpcb```. Upload the
+or ```jlcpcb```. 
+
+If you want to modify the device and its production data you'll need to use KiCad.
+By default KiCad has no means to automatically generate the required
+production files from the schematic or the PCB layout. But KiCad has
+the ability to be extended using plugins. One of these plugins is the
+[Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit). This
+adds an icon to the PCB layout editor which allows to generate all required
+production files with one click. This is only needed if you want to modify
+the device. You don't need this if you are just going to produce the existing
+design as it is.
+
+![Fabrication Tolkit](.assets/jlcpcb_fabrication_toolkit.png)
+
+If you are ready to go, upload the
 [```ZIP``` for the example](https://github.com/MiSTle-Dev/Boards/blob/main/m0s_pmod/jlcpcb/gerber.zip)
 file from this directory.
 
