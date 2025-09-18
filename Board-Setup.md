@@ -6,7 +6,9 @@ them ranging from simple and cheap breadboard setups to complex, more powerful a
 |Board|Setup Outline|Power|
 |-----|-------------|-----|
 |TN20k <br>PI-Pico RP2040   |<img src="./.assets/pico_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|MiSTeryShield20kRPiPico|<img src="./.assets/pico.png" alt="image" width="50%" height="auto">|Tang USB-C port|
 |TN20k <br>M0S Dock         |<img src="./.assets/m0s_dock_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|MisteryShield20k|<img src="./.assets/shield.jpeg" alt="image" width="50%" height="auto">|Tang USB-C port|
 |TN20k <br>onboard BL616 MPU|<img src="./.assets/tn20k_onboard_bl616.png" alt="image" width="40%" height="auto">|Power Delivery pass-through USB Hub|
 |TC60k <br>onboard BL616 MPU|<img src="./.assets/console_usbhub_and_power_over_usb-a.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
 |Primer 25k<br>onboard BL616 MPU|<img src="./.assets/tp25k_bl616.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
