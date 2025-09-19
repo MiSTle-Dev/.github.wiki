@@ -3,6 +3,8 @@
 The Atari-Joystick-Port was introduced with the Atari 2600 Console in 1977.
 The original standard supported only 5 digital signals (up/down/left/right/fire).
 
+<img width="1138" height="775" alt="1000200302" src="https://github.com/user-attachments/assets/18d4838f-aee6-45a9-80df-9e59595b9197" />
+
 The spare pins on the DB9 port were later used for more buttons, paddles, lightguns etc.
 But the basic 5 input signals stayed the same.
 
