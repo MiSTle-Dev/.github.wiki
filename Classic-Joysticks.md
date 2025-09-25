@@ -52,7 +52,7 @@ Although the DB9 port supports more than one button, most joysticks & games of t
 
 **DB9 Joystick (and Mouse) Port 1** is supported by all **MiSTle** cores by default.
 
-**DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig**.
+**DB9 Joystick Port 2** can be connected to the **spare IO pins** with the **NanoMig** and the **MiSTeryNano**.
 Other cores may follow...
 
 ![MisteryShield Spare IO Pinheader](https://github.com/user-attachments/assets/501d418e-9ccc-4eec-bd1b-896ae326596d)
