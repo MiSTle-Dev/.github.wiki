@@ -10,7 +10,7 @@ also run the ```FPGA Companion``` firmware, avoiding the need to use a separate 
 
 The problem is that want both, the ```20K's FRIEND```'s ability to flash the FPGA _and_ the ```FPGA Companion```. The
 ```FPGA Companion``` firmware would thus have to be flashed into the BL616 to a different memory location
-as the ```20K's FRIEND``` firmware so that both firmware's can be stored in the BL616's flash memory simultaneously.
+as the ```20K's FRIEND``` firmware so that both firmwares can be stored in the BL616's flash memory simultaneously.
 Since the ```20K's FRIEND``` is stored first, it always acts as the primary firmware. It would thus need the
 ability to launch into the ```FPGA Companion``` firmware whenever needed. This ability has
 been introduced by Sipeed with the ```FPGA Partner``` firmware. The ```FPGA Partner``` can
@@ -24,14 +24,14 @@ versions as its primary firmware. The ```FPGA Partner``` thus needs to be encryp
 
 Unfortunately, early versions of the Tang Nano 20k did not use encryption and the fuse was not set. These early devices thus cannot run the
 encrypted ```FPGA Partner``` as there is no unencrypted version of the ```FPGA Partner``` and thus there is no
-way to install both firmware's simultaneously on the BL616. The use of one firmware is exclusive in these
+way to install both firmwares simultaneously on the BL616. The use of one firmware is exclusive in these
 devices.
 
-The encryption fuses and especially its accompanying encryption keys need to be set in factory. Thus an owner
+The encryption fuses and especially its accompanying encryption keys need to be set in factory. Thus, an owner
 of an old unencrypted Tang Nano 20k cannot enable the encryption fuse himself. On these old devices, the
-```FPGA Companion``` can still be installed as the primary firmware replacing the ```20K's FRIEND```. By doing so, the
+```FPGA Companion``` can still be installed as the primary firmware, replacing the ```20K's FRIEND```. By doing so, the
 user will lose the ability to update the FPGAs core or the retro ROMs in flash. However, it is possible to replace the ```FPGA Companion```
-back with the ```20K's FRIEND```. This can subsequently be used to update the FPGA and/or the ROMs. Afterwards the
+back with the ```20K's FRIEND```. This can subsequently be used to update the FPGA and/or the ROMs. Afterward the
 ```FPGA Companion``` can be flashed again as the primary firmware. Each update of the FPGA or the ROMs thus
 requires flashing the BL616 of these early Tang Nano 20k's two times.
 
@@ -52,7 +52,7 @@ onboard BL616 µC usability for enhanced firmware
 
 It turned out Sipeed has started to encrypt the firmware (OTP fused) to prevent clones of their boards as you cannot install their firmware on a device without matching encryption keys. This also means that early boards won't be able to use any recent firmware like as they also lack this key.
 
-In order to allow user's to make use of the bl616 µC while maintaining copy protection a new firmware called ``fpga_partner`` (1st stage, addr 0x0) was created that basically starts another firmware (2nd stage) at addr 0x40000 if no PC USB port (FPGA Programmer) detected. 
+In order to allow user's to make use of the bl616 µC while maintaining copy protection, a new firmware called ``fpga_partner`` (1st stage, addr 0x0) was created that basically starts another firmware (2nd stage) at addr 0x40000 if no PC USB port (FPGA Programmer) detected. 
 
 **Programmer Toolset**  
 [BouffaloLabFlashCube Version 1.1 for ***_cfg.ini**](\.assets/bouffalo_flash_cube-1.1.zip)  
@@ -63,8 +63,8 @@ It is so far impossible to figure out if you have a **fused** 3921 assembly that
 The only way is to try it out by programming the ``fpga_companion_NANO20K_cfg.ini`` and handle according to the sympthoms you will face.
 
 # Symptoms improper fw/hw combination
-In case the firmware signature does not match with the one from that bl616 accepts you will continue to see the device as ``USB Serial Device (COMxyz)`` (Linux ``Bouffalo CDC DEMO``) mode after a power cycle. Not even the ``UPDATE`` button have to be pressed and bl616 stays as long in that state till a proper matching firmware is loaded + power cycled.  
-In case you see a new ``USB Serial Port (COMxyz)`` (Linux ``FTDI USB Serial Device``) everything is fine and you are lucky owner of a fused PCBA.  
+In case the firmware signature does not match with the one from that bl616 accepts, you will continue to see the device as ``USB Serial Device (COMxyz)`` (Linux ``Bouffalo CDC DEMO``) mode after a power cycle. Not even the ``UPDATE`` button have to be pressed and bl616 stays as long in that state till a proper matching firmware is loaded + power cycled.  
+In case you see a new ``USB Serial Port (COMxyz)`` (Linux ``FTDI USB Serial Device``) everything is fine, and you are the lucky owner of a fused PCBA.  
 
 In a nutshell all possible combinations:
 |programmed firmware|power cycle|bl616 in Device Manager|TN20k type|unbrick remedy|
@@ -81,10 +81,10 @@ In a nutshell all possible combinations:
 <img width="590" height="241" alt="tn20k3921" src="https://github.com/user-attachments/assets/0264fbc9-35ab-4c79-8eca-5248f7856646" />
 
 In ideal world you own a newer TN20k 3921 PCBA that is fused. Just use the ``BouffaloLabFlashCube`` application and program ``fpga_companion_NANO20K_cfg.ini`` and that's it.  
-A user reported that ``bl616_fpga_partner_20kNano.bin`` had to be programmed at Addr 0x0 using Bouffalo**LabDevCube** once. After that all subsequent updates of ``fpga_companion_NANO20K_cfg.ini`` using ``BouffaloLabFlashCube`` had been sucessful.
+A user reported that ``bl616_fpga_partner_20kNano.bin`` had to be programmed at Addr 0x0 using Bouffalo**LabDevCube** once. After that, all subsequent updates of ``fpga_companion_NANO20K_cfg.ini`` using ``BouffaloLabFlashCube`` had been successful.
 
 # TN20k 3921 PCBA NOT fused
-Basically you do both ROM and FPGA bitstream programming with the [unencrypted TN20k factory firmware](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) and then as last step overwrite with ``fpga_companion_NANO20K_unfused_cfg.ini``. You will instantly loose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k_cfg.ini](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM using Gowin/ openFPGAloader. After that once again overwrite friend_20k with ``fpga_companion_NANO20K_unfused_cfg.ini`` to get FPGA-Companion again up and running.
+Basically you do both ROM and FPGA bitstream programming with the [unencrypted TN20k factory firmware](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) and then as last step overwrite with ``fpga_companion_NANO20K_unfused_cfg.ini``. You will instantly lose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k_cfg.ini](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM using Gowin/ openFPGAloader. After that, once again overwrite friend_20k with ``fpga_companion_NANO20K_unfused_cfg.ini`` to get FPGA-Companion again up and running.
 
 # TN20k unmarked PCBA NOT fused
-Old HW suffer a design flaw that had been so far irelevant. An excessive Capacitor ``C51`` [> location](\.assets/rework_c51.png) blocks the SPI HW Interface in between BL616 and FPGA needed for the Companion firmware communication. For the dauntless there is an option to unsolder the C51 capacitor in order to make stoneold TN20k from HW point of view compatible to run the FPGA-Companion. There is a serious risk of damaging the board during rework ! You will need a rework place with magnifying glass / microscope, soldering iron and expericence in SMD rework tasks.
+Old HW suffer a design flaw that had been so far irrelevant. An excessive Capacitor ``C51`` [> location](\.assets/rework_c51.png) blocks the SPI HW Interface in between BL616 and FPGA needed for the Companion firmware communication. For the dauntless, there is an option to unsolder the C51 capacitor in order to make stone old TN20k from HW point of view compatible to run the FPGA-Companion. There is a serious risk of damaging the board during rework ! You will need a rework place with magnifying glass / microscope, soldering iron and experience in SMD rework tasks.
