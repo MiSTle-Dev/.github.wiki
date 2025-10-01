@@ -15,7 +15,7 @@ Since the ```20K's FRIEND``` is stored first, it always acts as the primary firm
 ability to launch into the ```FPGA Companion``` firmware whenever needed. This ability has
 been introduced by Sipeed with the ```FPGA Partner``` firmware. The ```FPGA Partner``` can
 replace the factory installed ```20K's FRIEND``` and is able to cooperate with the additionally
-installed ```FPGA Companion```. This ``FPGA Partner``` is distributed with the [various FPGA Companion releases](https://github.com/MiSTle-Dev/FPGA-Companion/releases). The variant for the Tang Nano 20k is named ```bl616_fpga_partner_nano20k.bin```.
+installed ```FPGA Companion```. This ```FPGA Partner``` is distributed with the [various FPGA Companion releases](https://github.com/MiSTle-Dev/FPGA-Companion/releases). The variant for the Tang Nano 20k is named ```bl616_fpga_partner_nano20k.bin```.
 
 Another problem is that at one point, Sipeed decided to set the firmware encryption fuse on the BL616. This was done to
 prevent third party clones of the Tang Nano 20k and the Tang Nano 20k would then only run encrypted firmware
