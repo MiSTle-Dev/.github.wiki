@@ -3,8 +3,8 @@ the FPGA and its flash memory from a PC via USB. It's the BL616 which is connect
 USB-C connector of the Tang Nano 20k.
 
 The ability to program the FPGA is implemented by the factory pre-installed firmware of the
-BL616. This firmware emulates a FTDI FT2232 JTAG bridge chip. The BL616 identifies itself as
-with the vendor ```SIPEED``` and the device ```20K's FRIEND```.  This BL616 can potentially
+BL616. This firmware emulates a FTDI FT2232 JTAG bridge chip. The BL616 identifies itself 
+with the vendor name ```SIPEED``` and the device name ```20K's FRIEND```.  This BL616 can potentially
 also run the FPGA Companion firmware, avoiding the need to use a separate device to run the
 FPGA Companion firmware. 
 
