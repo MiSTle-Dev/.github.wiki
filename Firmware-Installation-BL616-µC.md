@@ -16,13 +16,17 @@ M0S DOCK <img width="520" height="210" alt="m0s_dock_top" src="https://github.co
 
 TANG NANO 20k <img width="643" height="256" alt="tn20kupdate" src="https://github.com/user-attachments/assets/0091f902-f5b0-41a8-b0d1-0b49ded9e7dc" />
 
-Old CONSOLE <img width="575" height="392" alt="boot_button" src="https://github.com/user-attachments/assets/e0dbdc71-7f2e-412f-bb27-60de27ce21eb" />
+Old CONSOLE 60k/138k <img width="575" height="392" alt="boot_button" src="https://github.com/user-attachments/assets/e0dbdc71-7f2e-412f-bb27-60de27ce21eb" />
 
-New CONSOLE 32001**C** <img width="375" height="292" alt="console_new_boot" src="https://github.com/user-attachments/assets/0ce4905b-abd1-4a5b-ad87-ed0841b70015" />
+New CONSOLE 60k/138k 32001**C** <img width="375" height="292" alt="console_new_boot" src="https://github.com/user-attachments/assets/0ce4905b-abd1-4a5b-ad87-ed0841b70015" />
 
 TANG PRIMER 25k <img width="700" height="339" alt="tp25k_program" src="https://github.com/user-attachments/assets/56e100fe-c2bd-4466-946b-19588b42d940" />  
-**Shorten the two Test Points, marked as 3V3 & TDO** and then connect USB-C cable  
 
+>> **Shorten the two Test Points, marked as 3V3 & TDO** and then connect USB-C cable  
+
+TANG MEGA 138k Pro  
+
+TANG MEGA 60k  
 
 3. Flash Process:
    - Refresh COM ports → Select Port/SN → **Download**
