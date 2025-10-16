@@ -20,6 +20,7 @@ cores have been implemented for the MiSTle like e.g.:
   - [VIC20 Nano](https://github.com/MiSTle-Dev/VIC20Nano), Commodore VIC20
   - [A2600 Nano](https://github.com/MiSTle-Dev/A2600Nano), Atari VCS 2600
   - [NanoApple2](https://github.com/MiSTle-Dev/NanoApple2), Apple IIe
+  - [C16 Nano](https://github.com/MiSTle-Dev/C16Nano), Commodore C16 Plus/4
 
 The MCU runs the [FPGA-Companion
 firmware](https://github.com/MiSTle-Dev/FPGA-Companion) and provides
