@@ -14,6 +14,7 @@ them ranging from simple and cheap breadboard setups to complex, more powerful a
 |TC60k / 138k <br>onboard BL616 MPU|<img src="./.assets/console_usbhub_and_power_over_usb-a.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
 |Primer 25k<br>onboard BL616 MPU|<img src="./.assets/tp25k_bl616.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
 |TM 138k Pro<br>onboard BL616 MPU|<img src="./.assets/ds2_tm138kpro.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
+|TM 60k <br>onboard BL616 MPU| |Power Delivery pass-through USB Hub|
 |TC60k <br>PMOD PI-ZERO          |<img src="./.assets/console60k_zero.png" alt="image" width="50%" height="auto">|Console USB-C MCU port|
 |TC60k <br>M0S Dock|<img src="./.assets/console60k_m0s.png" alt="image" width="50%" height="auto">|Console USB-C MCU port|
 |TM 60k <br>M0S Dock        |<img src="./.assets/mega60k.png" alt="image" width="50%" height="auto"> |12V via USB-C Power Adapter or <br><br> USB-C MCU port <br> Power Delivery pass-through USB Hub|
