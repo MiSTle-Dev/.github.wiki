@@ -100,8 +100,8 @@ The table below summarizes the current flash ROM usage.
 | 0x940000 - 0x97ffff | 256k | 138k | Atari STE Primary TOS |
 | 0x980000 - 0x9affff | 256k | 138k | Atari ST Secondary TOS |
 | 0x9c0000 - 0x9fffff | 256k | 138k | Atari STE Secondary TOS |
-| 0xa00000 - 0xa07fff | 32k | 138k | C1541 Dolphin DOS 2 |
-| 0xa0c000 - 0xa0ffff | 16k | 138k | C1541 CBM DOS 2.6 |
-| 0xa14000 - 0xa17fff | 16k | 138k | C1541 Speed DOS Plus |
-| 0xa1c000 - 0xa1ffff | 16k | 138k | C1541 Jiffy DOS |
+| 0x700000 - 0x707fff | 32k | 138k | C1541 Dolphin DOS 2 |
+| 0x70c000 - 0x70ffff | 16k | 138k | C1541 CBM DOS 2.6 |
+| 0x714000 - 0x717fff | 16k | 138k | C1541 Speed DOS Plus |
+| 0x71c000 - 0x71ffff | 16k | 138k | C1541 Jiffy DOS |
 
