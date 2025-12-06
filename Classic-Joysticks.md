@@ -68,3 +68,13 @@ How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield2
 
 for the NanoMig on the Tang Nano 20K
 ![SPARE IO for  2nd DB9 JOYSTICK B](https://github.com/user-attachments/assets/95c748db-59cf-4562-9040-00c8ce83bde5)
+
+
+### How the iconic Competition Pro joystick was created
+
+![1000216226](https://github.com/user-attachments/assets/119f6d08-af85-4554-91c6-233a3d140c3a)
+
+
+https://www.youtube.com/watch?v=_4QQDqkVCng
+
+
