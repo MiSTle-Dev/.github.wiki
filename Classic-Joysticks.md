@@ -61,7 +61,8 @@ Other cores may follow...
 ### Wiring 
 
 How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield20K/RPiPico**
-![1000194397](https://github.com/user-attachments/assets/823c2368-2c66-47bd-a25a-c9cf9c30b38f)
+![SPARE IO - DB9 port adapter](https://github.com/user-attachments/assets/2628ed0a-07a0-4ebd-bb02-add7e22de742)
+
 
 
 ### Pin Assignments 
@@ -73,6 +74,7 @@ for the NanoMig on the Tang Nano 20K
 ### How the iconic Competition Pro joystick was created
 
 ![1000216226](https://github.com/user-attachments/assets/119f6d08-af85-4554-91c6-233a3d140c3a)
+![SPARE IO - DB9 port adapter](https://github.com/user-attachments/assets/a1e272ad-c3ef-46a5-85dd-5ae68c0675f8)
 
 
 https://www.youtube.com/watch?v=_4QQDqkVCng
