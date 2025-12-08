@@ -74,7 +74,6 @@ for the NanoMig on the Tang Nano 20K
 ### How the iconic Competition Pro joystick was created
 
 ![1000216226](https://github.com/user-attachments/assets/119f6d08-af85-4554-91c6-233a3d140c3a)
-![SPARE IO - DB9 port adapter](https://github.com/user-attachments/assets/a1e272ad-c3ef-46a5-85dd-5ae68c0675f8)
 
 
 https://www.youtube.com/watch?v=_4QQDqkVCng
