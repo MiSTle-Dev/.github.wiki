@@ -22,8 +22,6 @@ that came with the Atari-Joystick-Port
 
 * ColecoVision
 
-* Neo Geo (AES/MVS)
-
 * Commodore VIC20/C64/C128
 
 * Commodore Amiga Series (1000/500/2000/3000/600/1200/4000/CDTV/CD32)
