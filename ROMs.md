@@ -112,13 +112,13 @@ The table below summarizes the current flash ROM usage.
 | ROM | Size | Filename | Download|
 |---------|---------|---------|-----------|
 256k | Atari ST Primary TOS	|TOS104GE.IMG	|https://www.atariworld.org/tos-rom/	
-256k | Atari STE Primary TOS	|TOS162DE.IMG		
-256k | Atari ST Secondary TOS	|tos206de.img		
-256k | Atari STE Secondary TOS	|tos206de.img		
+256k | Atari STE Primary TOS	|TOS162DE.IMG	|https://www.atariworld.org/tos-rom/		
+256k | Atari ST Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/		
+256k | Atari STE Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/		
 32k | C1541 Dolphin DOS 2	|2dosa_c.bin	|https://e4aws.silverdr.com/projects/dolphindos2/	
 16k | C1541 CBM DOS 2.6	|dos1541-325302-01+901229-05.bin	|https://sourceforge.net/p/vice-emu/code/HEAD/tree/trunk/vice/data/DRIVES/dos1541-325302-01%2B901229-05.bin	
 16k | C1541 Speed DOS Plus	|C1541.ROM	|https://rr.pokefinder.org/wiki/Speed_DOS#Binaries	
 16k | C1541 Jiffy DOS	        |JiffyDOS_C1541.bin	|https://www.go4retro.com/products/jiffydos/					
 256k | Amiga Kickstart 1.3	|kick13.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials	
-512k | Amiga Kickstart 3.1	|kick31.rom					
+512k | Amiga Kickstart 3.1	|kick31.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials				
 128k | Apple Macintosh	|1986-03 - 4D1F8172 - MacPlus v3.ROM	|https://www.macintoshrepository.org/7038-all-macintosh-roms-68k-ppc-	
