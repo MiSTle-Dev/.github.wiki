@@ -123,6 +123,6 @@ The table below summarizes the current flash ROM usage.
 512k | Amiga Kickstart 3.1*	|kick31.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials				
 128k | Apple Macintosh	|1986-03 - 4D1F8172 - MacPlus v3.ROM	|https://www.macintoshrepository.org/7038-all-macintosh-roms-68k-ppc-	
 
-* commercial
+\* commercial product
 
 Before the flash process the ROMs must be renamed to suffix .bin
