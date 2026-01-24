@@ -109,7 +109,7 @@ The table below summarizes the current flash ROM usage.
 ## ROM download
 
 
-| Size | TN20K |ROM | Filename | Download|
+| Size| TN20K    | ROM                      | Filename                       | Download                                                            |
 |-----|----------|--------------------------|--------------------------------|---------------------------------------------------------------------|
 |256k | 0x100000 | Atari ST Primary TOS	|TOS104GE.IMG	|https://www.atariworld.org/tos-rom/|
 |256k | 0x140000 | Atari STE Primary TOS	|TOS162DE.IMG	|https://www.atariworld.org/tos-rom/	|	
