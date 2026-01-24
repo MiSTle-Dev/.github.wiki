@@ -59,7 +59,8 @@ Other cores may follow...
 ### Wiring 
 
 How to wire a **DB9 Port** to the **Spare IO Pinheader** of the **MysteryShield20K/RPiPico**
-![SPARE IO - DB9 port adapter](https://github.com/user-attachments/assets/2628ed0a-07a0-4ebd-bb02-add7e22de742)
+
+![SPARE IO - DB9 port adapter](https://github.com/user-attachments/assets/1c0d40f2-8585-48ba-87d1-d44055c1f65f)
 
 
 
