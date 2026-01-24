@@ -125,9 +125,9 @@ The table below summarizes the current flash ROM usage.
 
 \* commercial product
 
-The Amiga ROMs share the same location because only one can be flashed.
+The **Amiga ROMs** share the same location because only one can be flashed.
 Either version 1.3 or 3.1. HDD boot is only supported by Kick 3.1.
 
-Before the flash process - the ROMs must be renamed with the suffix .bin \
+Before the flash process - the ROMs must be renamed with the suffix **.bin** 
 
-Flash only one ROM at a time. Unplug the Tang and replug to flash the next ROM.
+Flash only one ROM at a time. Unplug the Tang and replug it to flash the next ROM.
