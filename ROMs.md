@@ -125,4 +125,4 @@ The table below summarizes the current flash ROM usage.
 
 \* commercial product
 
-Before the flash process - the ROMs must be renamed to suffix .bin
+Before the flash process - the ROMs must be renamed with the suffix .bin
