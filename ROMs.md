@@ -111,17 +111,17 @@ The table below summarizes the current flash ROM usage.
 
 | Size | TN20K |ROM | Filename | Download|
 |----|----------------------------|--------------------------------|-----------|
-256k | 0x100000 | Atari ST Primary TOS	|TOS104GE.IMG	|https://www.atariworld.org/tos-rom/	
-256k | 0x140000 | Atari STE Primary TOS	|TOS162DE.IMG	|https://www.atariworld.org/tos-rom/		
-256k | 0x180000 | Atari ST Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/		
-256k | 0x1c0000 | Atari STE Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/		
-32k | 0x200000 | C1541 Dolphin DOS 2	|2dosa_c.bin	|https://e4aws.silverdr.com/projects/dolphindos2/	
-16k | 0x20c000 | C1541 CBM DOS 2.6	|dos1541-325302-01+901229-05.bin	|https://sourceforge.net/p/vice-emu/code/HEAD/tree/trunk/vice/data/DRIVES/dos1541-325302-01%2B901229-05.bin	
-16k | 0x214000 | C1541 Speed DOS Plus	|C1541.ROM	|https://rr.pokefinder.org/wiki/Speed_DOS#Binaries https://csdb.dk/release/?id=21767&show=summary	
-16k | 0x21c000 | C1541 Jiffy DOS*	        |JiffyDOS_C1541.bin	|https://www.go4retro.com/products/jiffydos/					
-256k | 0x400000 | Amiga Kickstart 1.3*	|amiga-os-130.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials	
-512k | 0x400000 | Amiga Kickstart 3.1*	|amiga-os-310-a500.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials				
-128k | 0x480000 | Apple Macintosh	|1986-03 - 4D1F8172 - MacPlus v3.ROM	|https://www.macintoshrepository.org/7038-all-macintosh-roms-68k-ppc-	
+|256k | 0x100000 | Atari ST Primary TOS	|TOS104GE.IMG	|https://www.atariworld.org/tos-rom/|
+|256k | 0x140000 | Atari STE Primary TOS	|TOS162DE.IMG	|https://www.atariworld.org/tos-rom/	|	
+|256k | 0x180000 | Atari ST Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/	|	
+|256k | 0x1c0000 | Atari STE Secondary TOS	|tos206de.img	|https://www.atariworld.org/tos-rom/	|	
+|32k | 0x200000 | C1541 Dolphin DOS 2	|2dosa_c.bin	|https://e4aws.silverdr.com/projects/dolphindos2/|	
+|16k | 0x20c000 | C1541 CBM DOS 2.6	|dos1541-325302-01+901229-05.bin	|https://sourceforge.net/p/vice-emu/code/HEAD/tree/trunk/vice/data/DRIVES/dos1541-325302-01%2B901229-05.bin|	
+|16k | 0x214000 | C1541 Speed DOS Plus	|C1541.ROM	|https://rr.pokefinder.org/wiki/Speed_DOS#Binaries https://csdb.dk/release/?id=21767&show=summary|	
+|16k | 0x21c000 | C1541 Jiffy DOS*	        |JiffyDOS_C1541.bin	|https://www.go4retro.com/products/jiffydos/|					
+|256k | 0x400000 | Amiga Kickstart 1.3*	|amiga-os-130.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials|	
+|512k | 0x400000 | Amiga Kickstart 3.1*	|amiga-os-310-a500.rom	|https://play.google.com/store/apps/details?id=com.cloanto.amigaforever.essentials|				
+|128k | 0x480000 | Apple Macintosh	|1986-03 - 4D1F8172 - MacPlus v3.ROM	|https://www.macintoshrepository.org/7038-all-macintosh-roms-68k-ppc-	|
 
 \* commercial product
 
