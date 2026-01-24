@@ -126,4 +126,4 @@ The table below summarizes the current flash ROM usage.
 \* commercial product
 
 Before the flash process - the ROMs must be renamed with the suffix .bin
-\Flash only one ROM at the time. Unplug the Tang and replug to flash the next ROM.
+\ Flash only one ROM at the time. Unplug the Tang and replug to flash the next ROM.
