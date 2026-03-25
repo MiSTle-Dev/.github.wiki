@@ -24,9 +24,10 @@ TANG PRIMER 25k <img width="700" height="339" alt="tp25k_program" src="https://g
 
 >> **Shorten the two Test Points, marked as 3V3 & TDO** and then connect USB-C cable  
 
-TANG MEGA 138k Pro  
+TANG MEGA 138k Pro <p align="center"><img src="./.assets/Mega-138kpro_update.jpg" alt="image" width="40%" height="auto"></p>
 
-TANG MEGA 60k  
+
+TANG MEGA 60k <p align="center"><img src="./.assets/Mega-neo_update.jpg" alt="image" width="40%" height="auto"></p>
 
 3. Flash Process:
    - Refresh COM ports → Select Port/SN → **Download**

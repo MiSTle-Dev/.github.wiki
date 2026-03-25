@@ -87,7 +87,7 @@ The table below summarizes the current flash ROM usage.
 | 0x21c000 - 0x21ffff | 16k | 20k, 25k | C1541 Jiffy DOS |
 | 0x400000 - 0x47ffff | 512k | 20k, 25k, 60k | Amiga |
 | 0x480000 - 0x49ffff | 128k | 20k | Apple Macintosh |
-| 0x500000 - 0x53ffff | 256k | 60k | Atari ST Primary TOS |
+| 0x500000 - 0x53ffff | 256k | 60k [^1] | Atari ST Primary TOS |
 | 0x540000 - 0x57ffff | 256k | 60k | Atari STE Primary TOS |
 | 0x580000 - 0x5affff | 256k | 60k | Atari ST Secondary TOS |
 | 0x5c0000 - 0x5fffff | 256k | 60k | Atari STE Secondary TOS |
@@ -105,6 +105,7 @@ The table below summarizes the current flash ROM usage.
 | 0x714000 - 0x717fff | 16k | 138k | C1541 Speed DOS Plus |
 | 0x71c000 - 0x71ffff | 16k | 138k | C1541 Jiffy DOS |
 
+[^1] Console 60k/138k
 
 ## ROM download
 

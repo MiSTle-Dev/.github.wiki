@@ -5,12 +5,12 @@ them ranging from simple and cheap breadboard setups to complex, more powerful a
 
 |Board|Setup Outline|Power|
 |-----|-------------|-----|
-|TN20k <br>PI-Pico RP2040   |<img src="./.assets/pico_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
-|MiSTeryShield20kRPiPico|<img src="./.assets/pico.png" alt="image" width="50%" height="auto">|Tang USB-C port|
-|MiSTeryShield20k lite|<img src="./.assets/photo.jpeg" alt="image" width="40%" height="auto">|Tang USB-C port|
-|TN20k <br>M0S Dock         |<img src="./.assets/m0s_dock_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
-|MisteryShield20k|<img src="./.assets/shield.jpeg" alt="image" width="50%" height="auto">|Tang USB-C port|
-|TN20k <br>onboard BL616 MPU|<img src="./.assets/tn20k_onboard_bl616.png" alt="image" width="40%" height="auto">|Power Delivery pass-through USB Hub|
+|TN20k <br>PI-Pico RP2040 / RP2350   |<img src="./.assets/pico_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|MiSTeryShield20kRPiPico<br>RP2040 / RP2350|<img src="./.assets/pico.png" alt="image" width="50%" height="auto">|Tang USB-C port|
+|MiSTeryShield20k lite <br> RP2040|<img src="./.assets/photo.jpeg" alt="image" width="40%" height="auto">|Tang USB-C port|
+|TN20k <br>M0S Dock (BL616)|<img src="./.assets/m0s_dock_tn20k.png" alt="image" width="70%" height="auto">|Tang USB-C port|
+|MisteryShield20k <br> M0S Dock (BL616)|<img src="./.assets/shield.jpeg" alt="image" width="50%" height="auto">|Tang USB-C port|
+|MiSTeryShield20kRPiPico<br><br>onboard BL616 MPU<br><br>Shield re-purpose<br>utilize USB hub + Joystick D9 + MIDI|<img src="./.assets/shield_bl616.png" alt="image" width="50%" height="auto"><img src="./.assets/shield_usb_soldering.jpg" alt="image" width="50%" height="auto">|USB-A Power Adapter|
 |TC60k / 138k <br>onboard BL616 MPU|<img src="./.assets/console_usbhub_and_power_over_usb-a.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
 |Primer 25k<br>onboard BL616 MPU|<img src="./.assets/tp25k_bl616.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
 |TM 138k Pro<br>onboard BL616 MPU|<img src="./.assets/ds2_tm138kpro.png" alt="image" width="50%" height="auto">|Power Delivery pass-through USB Hub|
