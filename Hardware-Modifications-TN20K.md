@@ -1,7 +1,31 @@
 # JTAG programming via PiPico 
 
+The latest FPGA-Companion has the ability to programm the FPGA from the PiPico.  
+Cores can be selected by hitting shift + F12.  
+The following wiring is required:
+
 <img src="https://github.com/user-attachments/assets/c20709ae-06dc-4f2a-84b2-713cb396b8ed" />
 
 
 # Buzzer addon for drive sounds
+
+Pin 53 on the Tang Nano 20K is reserved for drive sounds 
+played back on a passive Buzzer.
+
+Do not connect a Buzzer directly to the pin!
+A small circuit is required!
+
+For a Piezo Buzzer:
+<img src="https://github.com/user-attachments/assets/c57a2015-6a90-44ad-ad99-d0db610f6248" />
+
+For a Magnetic Buzzer:
+<img src="https://github.com/user-attachments/assets/5227631c-73a3-4741-8f23-7ca785937a7e" />
+
+Ready to use:  
+<img src="https://github.com/user-attachments/assets/543077e5-78db-43f7-9bd8-591ed6385ef5" />
+<img src="https://github.com/user-attachments/assets/bd7624b2-93b8-4365-960d-5f40c583d149" />
+
+
+
+
 
