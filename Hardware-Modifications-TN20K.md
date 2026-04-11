@@ -2,6 +2,7 @@
 
 The latest FPGA-Companion has the ability to programm the FPGA from the PiPico.  
 Cores can be selected by hitting shift + F12.  
+  
 The following wiring is required:
 
 <img src="https://github.com/user-attachments/assets/c20709ae-06dc-4f2a-84b2-713cb396b8ed" />
