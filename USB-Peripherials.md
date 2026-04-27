@@ -38,6 +38,7 @@ Powered by **Power Supply Adapter**
 ## Proven USB Joysticks
 | Type | Version | USB ID |BL616 (M0S)|Pi Pico|
 |------|---------|--------|-----------|-------|
+|[COMPETITION PRO EXTRA USB KOKA EDITION](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650210-BK| - | OK | OK |
 |[COMPETITION PRO EXTRA USB V3](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650212-BKRD| 0738:2217 | OK  except for button mapping | initialisation fails |
 |SIPEED SNES Style Pad||?|OK|OK|
 
