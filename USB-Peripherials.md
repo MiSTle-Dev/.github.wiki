@@ -1,7 +1,7 @@
 ## Proven USB Hubs Circuits
 
 | Type |USB ID| USB Hub IC|Hub IC Vendor|BL616 (M0S)|Pi Pico|
-|------|-|--------|-----------|-|-------|
+|------|-------|--------|-----------|-|-------|
 | 1+4                                   |1a86:|[CH334](https://www.wch-ic.com)|WCH-IC|OK|OK|
 | 1+4                       ||[FE1.1S](http://www.terminus-tech.com) |Terminus-tech|OK|OK|
 | [1+3] (https://a.aliexpress.com/_EIidgjH)|214b:7250|[HS8836A](https://github.com/user-attachments/assets/08624a63-2427-4d01-a9e2-a9cbb56a6a85)|Huasheng Electronics|OK|OK|
@@ -38,7 +38,7 @@ Powered by **Power Supply Adapter**
 
 ## Proven USB Joysticks
 | Type | Version | USB ID |BL616 (M0S)|Pi Pico|
-|------|---------|--------|-----------|-------|
+|--------------------------|---------------|-----------|-----------|-------|
 |COMPETITION PRO EXTRA USB KOKA EDITION |SL-650210-BK| - | OK | OK |
 |[SPEEDLINK COMPETITION PRO EXTRA USB V3](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650212-BKRD| 0x0079:0x181C| OK  except for button mapping | initialisation fails |
 |SIPEED SNES Style Pad||0x081F:0xE401|OK|OK|
