@@ -39,9 +39,9 @@ Powered by **Power Supply Adapter**
 ## Proven USB Joysticks
 | Photo | Type | Version | USB ID |BL616 (M0S)|Pi Pico|
 |-------|------------------------|---------------|-----------|-----------|-------|
-|<img width="100" height="100" alt="CompProExtra" src="https://github.com/user-attachments/assets/85ef327b-308d-4cb2-a0bf-8896fdf9e0fc" />|COMPETITION PRO EXTRA USB KOKA EDITION |SL-650210-BK| - | OK | OK |
-|<img width="100" height="100" alt="CompProExtra" src="https://github.com/user-attachments/assets/3672b0e3-6892-4c52-afbf-e0263f0c0a78" />|[SPEEDLINK COMPETITION PRO EXTRA USB V3](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650212-BKRD| 0x0079:0x181C| OK  except for button mapping | initialisation fails |
-|<img width="100" height="100" alt="SNES" src="https://github.com/user-attachments/assets/023cdd5e-2b3c-4e93-8a3f-da3347084c04" />|SIPEED SNES Style Pad||0x081F:0xE401|OK|OK|
+|<img alt="CompProExtra" src="https://github.com/user-attachments/assets/47dfda17-4545-42bf-ac52-2f035d670e9e" />|COMPETITION PRO EXTRA USB KOKA EDITION |SL-650210-BK| - | OK | OK |
+|<img alt="CompProExtra" src="https://github.com/user-attachments/assets/47dfda17-4545-42bf-ac52-2f035d670e9e" />|[SPEEDLINK COMPETITION PRO EXTRA USB V3](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650212-BKRD| 0x0079:0x181C| OK  except for button mapping | initialisation fails |
+|<img alt="SNES" src="https://github.com/user-attachments/assets/7b946601-a6b9-4449-9c3b-7b9e5661d98d" />|SIPEED SNES Style Pad||0x081F:0xE401|OK|OK|
 
 ## Proven USB Gamepads
 | Type | USB ID|BL616 (M0S)|Pi Pico|
