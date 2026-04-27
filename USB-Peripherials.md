@@ -22,6 +22,7 @@ Powered via **PiPico or M0S Dock**
 * [USB3.0*3 1+3 Hub Style E](https://a.aliexpress.com/_EHxG1Ow)
 * [Aukey CB-C64](https://images.aukey.com/en/downloads/CB-C64%20%20User%20Manual.pdf)
 * [Ugreen CM480 15651]()
+* [USB Neo-Hub](https://github.com/OLIMEX/USB-NeoHub)
 
 ## USB Hubs with Power Delivery (PD) pass-through
 To Power Tang Board + USB Devices like Keyboard etc.  
