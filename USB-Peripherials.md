@@ -44,7 +44,7 @@ Powered by **Power Supply Adapter**
 |<img alt="CompProExtra" src="https://github.com/user-attachments/assets/47dfda17-4545-42bf-ac52-2f035d670e9e" />|[SPEEDLINK COMPETITION PRO EXTRA USB V3](https://www.speedlink.com/en/COMPETITION-PRO-EXTRA-USB-Joystick-black-red/SL-650212-BKRD)|SL-650212-BKRD| 0x0079:0x181C| OK  except for button mapping | initialization fails |
 |<img alt="SNES" src="https://github.com/user-attachments/assets/7b946601-a6b9-4449-9c3b-7b9e5661d98d" />|SIPEED SNES Style Pad||0x081F:0xE401|OK|OK|
 
-*The first generation of the Competition Pro USB had a very low polling (12 x sec.) rate, which made it unusable for action games.
+*The first generation of the Competition Pro USB has a very low polling (12 x sec.) rate, which makes it unusable for action games.
 
 ## Proven USB Gamepads
 | Type | USB ID|BL616 (M0S)|Pi Pico|
