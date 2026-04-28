@@ -37,7 +37,7 @@ Powered by **Power Supply Adapter**
 * DM CHB081
 
 ## Proven USB Joysticks
-| Photo | Type | Version | USB ID |BL616 (M0S)|Pi Pico|
+| Photo | Type | Version | USB ID |BL616 (M0S)|Pi Pico/2|
 |-------|------------------------|---------------|-----------|-----------|-------|
 |<img alt="CompProExtra" src="https://github.com/user-attachments/assets/47dfda17-4545-42bf-ac52-2f035d670e9e" />|COMPETITION PRO USB* | SL-6602/3 | : | OK | OK |
 |<img alt="CompProExtra" src="https://github.com/user-attachments/assets/47dfda17-4545-42bf-ac52-2f035d670e9e" />|COMPETITION PRO EXTRA USB KOKA EDITION |SL-650210-BK| 0x040b:0x6533 | OK | OK |
