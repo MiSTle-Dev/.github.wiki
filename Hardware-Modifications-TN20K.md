@@ -24,7 +24,7 @@ For a Piezo Buzzer:
 For a Magnetic Buzzer:
 <img src="https://github.com/user-attachments/assets/5227631c-73a3-4741-8f23-7ca785937a7e" />
 
-Ready to use:  
+Ready to use / circuit on board:  
 <img src="https://github.com/user-attachments/assets/543077e5-78db-43f7-9bd8-591ed6385ef5" />
 <img src="https://github.com/user-attachments/assets/bd7624b2-93b8-4365-960d-5f40c583d149" />
 
