@@ -44,6 +44,8 @@ BL616, ESP32 and wifi enabled Picos also provide bluetooth
 interfaces. Together with a system menu this could be used to connect
 wireless bluetooth periperals.
 
+On the bl616 this depends on [this issue](https://github.com/bouffalolab/bouffalo_sdk/issues/207)
+
 ## HxC compatible image selection
 
 Currently floppy disk images are selected via the on-screen-display. This
