@@ -20,8 +20,8 @@ settings for e.g.:
 ## Wireless Networking
 
 The BL616 as well as the ESP32 and also some variants of the Pi Pico
-boards come with integrated WiFi. This can [[currently be exposed to
-the Core via vitual serial port|AT-Wi‐Fi-modem.md]] allowing for a
+boards come with integrated WiFi. This can [currently be exposed to
+the Core via vitual serial port](AT-Wi‐Fi-modem.md) allowing for a
 [WiModem](https://www.cbmstuff.com/downloads/wimodem/wimodem_manual.pdf)
 like experience.
 
