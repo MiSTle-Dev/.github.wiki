@@ -45,10 +45,12 @@ onboard BL616 µC usability for enhanced firmware
 |TN20k unmarked|No   |No                    |Yes, [^2], Addr 0x0    |mutual exclusive [^3]|
 |TN20k 3921    |No   |No                    |Yes, Addr 0x0          |mutual exclusive [^3]|
 |TN20k 3921    |Yes  |Yes, Addr 0x0         |Yes, Addr 0x40000      |Yes, fpga_partner    |
+|TN20k 3923    |Yes  |Yes, Addr 0x0         |Yes, Addr 0x40000 [^4] |Yes, fpga_partner    |
 
 [^1]: external µC required: M0S Dock, PiPico or ESP32  
 [^2]: HW modification required to make compatible, Capacitor removal  
 [^3]: Restricted to single firmware at a time. ``friend_20k`` for FPGA programming or alternatively ``FPGA-Companion`` for the OSD  
+[^4]: adjusted fw needed  
 
 It turned out Sipeed has started to encrypt the firmware (OTP fused) to prevent clones of their boards as you cannot install their firmware on a device without matching encryption keys. This also means that early boards won't be able to use any recent firmware like as they also lack this key.
 
