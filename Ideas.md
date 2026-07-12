@@ -57,3 +57,6 @@ using software like [HxC File Selector](https://github.com/laurentd75/HxC_FF_Fil
 It could be nice to implement this interface in the MiSTle firmware as well
 allowing the cores and their embedded system to select images themselves
 bypassing the OSD.
+
+## www server and sdcard file download
+https://github.com/cesanta/mongoose

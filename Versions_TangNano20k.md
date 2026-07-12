@@ -86,7 +86,12 @@ In ideal world you own a newer TN20k 3921 PCBA that is fused. Just use the ``Bou
 A user reported that ``bl616_fpga_partner_20kNano.bin`` had to be programmed at Addr 0x0 using Bouffalo**LabDevCube** once. After that, all subsequent updates of ``fpga_companion_NANO20K_cfg.ini`` using ``BouffaloLabFlashCube`` had been successful.
 
 # TN20k 3923 PCBA fused
-Replacement for the older 3921 model that appeared in mid-2026. The BL616 MCU's SPI interface uses different pins than on the 3921 assembly, so the FPGA Companion firmware requires corresponding adjustments.
+Replacement for the older 3921 model that appeared in mid-2026. The BL616 MCU's SPI interface uses different pins than on the 3921 assembly, so the FPGA Companion firmware requires corresponding adjustments.  
+Regarding the Tang Nano 20K board revisions, the changes between v3921 and v3923 are as follows:
+* BL616 SPI MISO changed from GPIO 2 to GPIO 30 and SPI MOSI from GPIO 3 to GPIO 27.  
+* BOT side silkscreen correction: pins 25 and 26 were previously mislabeled, now corrected.  
+* Schematic correction: PIN25 and PIN26 labels were previously swapped, now fixed.  
+* HDMI termination change: previously 49.9 Ω pull‑up to 3.3 V, now changed to 499 Ω pull‑down to GND.  
 
 # TN20k 3921 PCBA NOT fused
 Basically you do both ROM and FPGA bitstream programming with the [unencrypted TN20k factory firmware](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) and then as last step overwrite with ``fpga_companion_NANO20K_unfused_cfg.ini``. You will instantly lose bitstream programming capability but have FPGA-Companion running. If you want to flash a new core then first [friend_20k_cfg.ini](https://github.com/MiSTle-Dev/FPGA-Companion/tree/main/src/bl616/friend_20k) need to programmed and after that you can start with programming a new core and maybe needed ROM using Gowin/ openFPGAloader. After that, once again overwrite friend_20k with ``fpga_companion_NANO20K_unfused_cfg.ini`` to get FPGA-Companion again up and running.
