@@ -9,6 +9,11 @@ The following wiring is required:
 
 <img src="https://github.com/user-attachments/assets/c20709ae-06dc-4f2a-84b2-713cb396b8ed" />
 
+# JTAG programming via M0SDock
+
+The M0S Dock can be used to program the FPGA by uploading a core bitstream via JTAG.  
+build target: m0sdock (MiSTeryShield)  
+[-> Readme / wiring:](https://github.com/MiSTle-Dev/FPGA-Companion/blob/main/src/bl616/README.md)
 
 # Buzzer addon for drive sounds
 
