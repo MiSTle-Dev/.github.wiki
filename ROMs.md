@@ -92,18 +92,14 @@ The table below summarizes the current flash ROM usage.
 | 0x580000 - 0x5affff | 256k | 60k | Atari ST Secondary TOS |
 | 0x5c0000 - 0x5fffff | 256k | 60k | Atari STE Secondary TOS |
 | 0x600000 - 0x67ffff | 512k | 138k | Amiga |
-| 0x700000 - 0x707fff | 32k | 60k | C1541 Dolphin DOS 2 |
-| 0x70c000 - 0x70ffff | 16k | 60k | C1541 CBM DOS 2.6 |
-| 0x714000 - 0x717fff | 16k | 60k | C1541 Speed DOS Plus |
-| 0x71c000 - 0x71ffff | 16k | 60k | C1541 Jiffy DOS |
+| 0x700000 - 0x707fff | 32k | 60k/138k | C1541 Dolphin DOS 2 |
+| 0x70c000 - 0x70ffff | 16k | 60k/138k | C1541 CBM DOS 2.6 |
+| 0x714000 - 0x717fff | 16k | 60k/138k | C1541 Speed DOS Plus |
+| 0x71c000 - 0x71ffff | 16k | 60k/138k | C1541 Jiffy DOS |
 | 0x900000 - 0x93ffff | 256k | 138k | Atari ST Primary TOS |
 | 0x940000 - 0x97ffff | 256k | 138k | Atari STE Primary TOS |
 | 0x980000 - 0x9affff | 256k | 138k | Atari ST Secondary TOS |
 | 0x9c0000 - 0x9fffff | 256k | 138k | Atari STE Secondary TOS |
-| 0x700000 - 0x707fff | 32k | 138k | C1541 Dolphin DOS 2 |
-| 0x70c000 - 0x70ffff | 16k | 138k | C1541 CBM DOS 2.6 |
-| 0x714000 - 0x717fff | 16k | 138k | C1541 Speed DOS Plus |
-| 0x71c000 - 0x71ffff | 16k | 138k | C1541 Jiffy DOS |
 
 [^1] Console 60k/138k
 
