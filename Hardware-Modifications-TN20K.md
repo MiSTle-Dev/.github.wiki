@@ -21,10 +21,9 @@ Pin 53 on the Tang Nano 20K is reserved for drive sounds
 played back on a passive Buzzer.
 
 > [!CAUTION]
-> Das ist eine rote Warnung (Caution-Box).
+> Do not connect a Buzzer directly to the pin! A small circuit is required!
 
-Do not connect a Buzzer directly to the pin!
-A small circuit is required!
+
 
 For a Piezo Buzzer:
 <img src="https://github.com/user-attachments/assets/c57a2015-6a90-44ad-ad99-d0db610f6248" />
