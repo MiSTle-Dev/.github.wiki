@@ -20,6 +20,9 @@ build target: m0sdock (MiSTeryShield)
 Pin 53 on the Tang Nano 20K is reserved for drive sounds 
 played back on a passive Buzzer.
 
+> [!CAUTION]
+> Das ist eine rote Warnung (Caution-Box).
+
 Do not connect a Buzzer directly to the pin!
 A small circuit is required!
 
