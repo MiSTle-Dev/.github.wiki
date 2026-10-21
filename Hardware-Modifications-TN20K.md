@@ -10,7 +10,7 @@ The following wiring is required:
 <img src="https://github.com/user-attachments/assets/c20709ae-06dc-4f2a-84b2-713cb396b8ed" />
 
 > [!WARNING]
->If you are using stock TN20K ```20K's FRIEND``` BL616 firmware the JTAG pins are **blocked** and Pico JTAG loader won't work. On fused (encrypted) boards update to 'partner' firmware and on unfused ones you need to keep BL616 in reset / fw update mode ```Bouffalo CDC DEMO``` to release needed pins.
+>If you are using stock TN20K ```20K's FRIEND``` BL616 firmware the JTAG pins are **blocked** and Pico JTAG loader won't work. On fused (encrypted) boards update to 'partner' firmware and on unfused ones you need to keep BL616 in fw update mode ```Bouffalo CDC DEMO``` (keep BOOT button pressed during power-up) to release needed pins.
 
 # JTAG programming via M0SDock
 
