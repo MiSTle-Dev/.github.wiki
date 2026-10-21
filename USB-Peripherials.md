@@ -59,6 +59,8 @@ Powered by **Power Supply Adapter**
 | Type        | USB ID      |BL616 (M0S)|Pi Pico|
 |-------------|-------------|-----------|-------|
 |ASIX AX88772B|0x0b95:0x772b|OK         |OK     |
-|ASIX AX88772 |0x0b95:0x7720|OK         |-      |
+|ASIX AX88772 |0x0b95:0x7720|OK         |OK     |
 |RTL8152      |0x0BDA:0x8152|OK         |-      |
+
+any other GbE dongles like **ASIX AX88179A or RTL8153** are not supported.
 
