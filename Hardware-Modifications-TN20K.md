@@ -1,7 +1,8 @@
 # JTAG programming via PiPico 
 
 The latest FPGA-Companion has the ability to programm the FPGA from the PiPico.  
-build target: MSP20K (MiSTeryShieldPico)
+build target: MSP20K (MiSTeryShieldPico, rp2040)  
+build target: MSP2_20K (MiSTeryShieldPico,Pico2 rp2350)  
 
 Cores can be selected by hitting shift + F12.  
   
