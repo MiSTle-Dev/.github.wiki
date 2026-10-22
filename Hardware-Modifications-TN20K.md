@@ -13,11 +13,12 @@ The following wiring is required:
 > [!WARNING]
 >If you are using stock TN20K ```20K's FRIEND``` BL616 firmware the JTAG pins are **blocked** and Pico JTAG loader won't work. On fused (encrypted) boards update to 'partner' firmware and on unfused ones you need to keep BL616 in fw update mode ```Bouffalo CDC DEMO``` (keep BOOT button pressed during power-up) to release needed pins.
 
-# JTAG programming via M0SDock
+# JTAG programming via M0SDock (BL616)
 
-The M0S Dock can be used to program the FPGA by uploading a core bitstream via JTAG.  
-build target: m0sdock (MiSTeryShield)  
-[-> Readme / wiring:](https://github.com/MiSTle-Dev/FPGA-Companion/blob/main/src/bl616/README.md)
+The M0S Dock assembled onto the MisteryShield can be used to program the FPGA by uploading a core bitstream via JTAG.  
+build target: m0sdock (MiSTeryShield) [-> see description of wiring M0S Dock:](https://github.com/MiSTle-Dev/FPGA-Companion/blob/main/src/bl616/README.md)
+
+<img src="https://raw.githubusercontent.com/MiSTle-Dev/FPGA-Companion/main/src/bl616/M0S.png" />
 
 # Buzzer addon for drive sounds
 
