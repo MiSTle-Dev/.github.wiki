@@ -25,7 +25,8 @@ build target: m0sdock (MiSTeryShield) [-> see description of wiring M0S Dock:](h
 Pin 53 on the Tang Nano 20K is reserved for drive sounds 
 played back on a passive Buzzer.
 
-Ready to use / circuit on board:  
+Ready to use Buzzer modules:  
+
 <img src="https://github.com/user-attachments/assets/543077e5-78db-43f7-9bd8-591ed6385ef5" />
 <img src="https://github.com/user-attachments/assets/bd7624b2-93b8-4365-960d-5f40c583d149" />  
 
