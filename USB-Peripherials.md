@@ -47,12 +47,13 @@ Powered by **Power Supply Adapter**
 *The first generation of the Competition Pro USB has a very low polling (12 x sec.) rate, which makes it unusable for action games.
 
 ## Proven USB Gamepads
-| Type | USB ID|BL616 (M0S)|Pi Pico|
-|------|--------|-----------|-------|
-|XBOX 360 Clone DataFrog|?|OK|OK|
-|XBOX 360 Wireless Clone RH-360|?|OK|OK|
-|Logitech RumblePad 2 |?|OK|OK|
-|Logitech DualAction |?|OK|OK|
+| Photo | Type | USB ID|BL616 (M0S)|Pi Pico|
+|-------|------|--------|-----------|-------|
+||XBOX 360 Clone DataFrog|?|OK|OK|
+||XBOX 360 Wireless Clone RH-360|?|OK|OK|
+||Logitech RumblePad 2 |?|OK|OK|
+||Logitech DualAction |?|OK|OK|
+||DATA FROG PC07 Twin SNES Adapter|0x0810:0x0001|OK|OK|
 
 ## LAN dongle
 
