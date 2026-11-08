@@ -32,7 +32,7 @@ Powered by **Power Supply Adapter**
 * [Huasheng 1+3 Hub](https://a.aliexpress.com/_EIidgjH) + selfmade Power Delivery  USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps   
 * [USB3.0*3 1+3 Hub Style E](https://a.aliexpress.com/_EHxG1Ow) + selfmade Power Delivery  USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps   
 * [Aukey CB-C64](https://images.aukey.com/en/downloads/CB-C64%20%20User%20Manual.pdf) + selfmade Power Delivery USB-A (M) to USB-A cable (M) + USB-A Power Supply Adapter 2Amps 
-* [BENFEI USB C Hub 5in1](https://www.amazon.de/dp/B0CSYYKB97) QinHeng Electronics USB Hub 0x1a86:0x8095
+* [BENFEI USB C Hub 5in1](https://www.amazon.de/dp/B0CSYYKB97) QinHeng Electronics USB Hub 0x1a86:0x8095 (only older version is working and delivering power)
 * Moman CT4
 * DM CHB081
 
@@ -53,7 +53,7 @@ Powered by **Power Supply Adapter**
 ||XBOX 360 Wireless Clone RH-360|?|OK|OK|
 ||Logitech RumblePad 2 |?|OK|OK|
 ||Logitech DualAction |?|OK|OK|
-||DATA FROG PC07 Twin SNES Adapter|0x0810:0x0001|OK|OK|
+|<img alt="PC07" src=".assets/datafrog_pc07.jpeg" />|DATA FROG PC07 Twin SNES Adapter|0x0810:0x0001|OK|OK|
 
 ## LAN dongle
 
