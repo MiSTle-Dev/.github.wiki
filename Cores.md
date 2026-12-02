@@ -4,7 +4,7 @@ The cores are the heart of the MiSTle retro experience. They implement
 the target device itself.
 
   - [NanoMig](Cores_NanoMig) implements the Commodore Amiga 500 and 1200
-  - [MiSTeryNano](https://github.com/MiSTle-Dev/MiSTeryNano), Atari ST
+  - [MiSTeryNano](Cores_MisteryNano), Atari ST(E)
   - [NanoMac](https://github.com/MiSTle-Dev/NanoMac), Apple Macintosh Plus
   - [C64 Nano](https://github.com/MiSTle-Dev/C64Nano), Commodore C64
   - [VIC20 Nano](https://github.com/MiSTle-Dev/VIC20Nano), Commodore VIC20

@@ -23,3 +23,8 @@ setup:
    - A joystick (either USB or on some setups a [classic DB9 joystick](Peripherals_ClassicJoysticks.md))
    - An SD card (usually a few Gigabytes are more than sufficient, some
      big retro games collections will require 16 Gigabytes and more)
+
+# Troubleshooting
+
+if you are having trouble getting your MiSTle setup to work the
+[troubleshooting guide may be helpful](Troubleshooting).
