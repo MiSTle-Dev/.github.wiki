@@ -53,7 +53,7 @@ Powered by **Power Supply Adapter**
 ||XBOX 360 Wireless Clone RH-360|?|OK|OK|
 ||Logitech RumblePad 2 |?|OK|OK|
 ||Logitech DualAction |?|OK|OK|
-|<img alt="PC07" src=".assets/datafrog_pc07.jpeg" />|DATA FROG PC07 Twin SNES Adapter|0x0810:0x0001|OK|OK|
+|<img alt="PC07" src="../.assets/datafrog_pc07.jpeg" />|DATA FROG PC07 Twin SNES Adapter|0x0810:0x0001|OK|OK|
 
 ## LAN dongle
 
