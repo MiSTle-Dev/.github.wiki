@@ -105,9 +105,9 @@ production data for this as well.
 
 The Tang series is a family of FPGA boards made by [Sipeed](https://sipeed.com/).
 Many of their boards are supported by the MiSTle project. All Tang boards
-use [FPGAs made by Gowin](https://gowinsemi.com) ([Tang Board overview](Board-Setup.md)).
+use [FPGAs made by Gowin](https://gowinsemi.com) ([Tang Board overview](Boards_Setup.md)).
 
- - [Tang Nano 20k](TangNano20k/) is a small and cheap FPGA Board
+ - [Tang Nano 20k](Boards_TangNano20k) is a small and cheap FPGA Board
    made by Sipeed. This is the board the MiSTle project started with.
 
 ## Custom MiSTle boards
@@ -115,8 +115,8 @@ use [FPGAs made by Gowin](https://gowinsemi.com) ([Tang Board overview](Board-Se
 The MiSTle projects provides [custom designed
 boards](https://github.com/MiSTle-Dev/Boards). These can e.g. be
 manufactured by [JLCPCB](http://jlcpcb.com) following [our
-instructions](JLCPCB-Order.md).
+instructions](Boards_JLCPCB-Order.md).
 
- - [Mini20k](Mini20k/) is a small board paring a Gowin GW2AR-LV18 FPGA
+ - [Mini20k](Baords/Mini20k) is a small board paring a Gowin GW2AR-LV18 FPGA
    with the RP2350 microcontroller and a USB hub to implement a
    minimal yet complete FPGA retro console.

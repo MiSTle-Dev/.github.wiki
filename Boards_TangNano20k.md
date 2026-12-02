@@ -32,9 +32,9 @@ which can be used to load cores into the dedicated 8MB flash memory.
 
 # Other documents
 
-  - [Tang Nano 20k hardware modifications](Hardware-Modifications-TN20K.md)
-  - [Tang Nano 20k Pinout](Pinout-Tang-Nano-20K.md)
-  - [Tang Nano Board Versions](Versions_TangNano20k.md)
+  - [Tang Nano 20k hardware modifications](Boards_TangNano20k_HardwareModifications)
+  - [Tang Nano 20k Pinout](Boards_TangNano20k_Pinout)
+  - [Tang Nano Board Versions](Boards_TangNano20k_Versions)
   
 
 
