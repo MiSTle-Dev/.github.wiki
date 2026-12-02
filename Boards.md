@@ -109,6 +109,9 @@ use [FPGAs made by Gowin](https://gowinsemi.com) ([Tang Board overview](Boards_S
 
  - [Tang Nano 20k](Boards_TangNano20k) is a small and cheap FPGA Board
    made by Sipeed. This is the board the MiSTle project started with.
+   Most cores are av available for this board.
+ - [Tang Primer 25k](Boards_TangPrimer25k) is a slightly bigger board.
+   Many cores are available for this board.
 
 ## Custom MiSTle boards
 
