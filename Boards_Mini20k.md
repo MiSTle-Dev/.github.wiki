@@ -20,7 +20,7 @@ setup.
   - 4 port USB hub
   - Optional Grove connector (e.g. for MIDI)
 
-![Mini20k in case](mini20k_cased.jpg)
+![Mini20k in case](.assets/mini20k_cased.jpg)
 
 The Mini20k is core compatible with the [Tang Nano 20k](../TangNano20k/) and runs cores synthesized
 for this board.
