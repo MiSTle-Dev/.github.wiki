@@ -20,5 +20,5 @@ Many cores additionally need a [ROM to be installed](Cores_ROMs).
 How to install the core into the flash memory of your board depends on the FPGA vendor
 and the operating host PCs system that's being used.
 
-  - [Installing cores on Gowin FPGAs using a Linux PC](Cores_Installation_Gowin_Linux.md)
+  - [Installing cores on Gowin FPGAs using a Linux PC](Cores_Installation_Gowin_Linux)
   
