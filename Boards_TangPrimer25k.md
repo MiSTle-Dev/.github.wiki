@@ -3,7 +3,7 @@
 Many MiSTle cores like the [NanoMig](Cores_NanoMig) or the
 [MisteryNano](Cores_MisterNano) can be used in the [Tang Primer
 25K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-25k/primer-25k.html). This
-offers a 10% bigger FPGA than the [Tang Nano 20K](Baords_TangNnao20k)
+offers a 10% bigger FPGA than the [Tang Nano 20K](Baords_TangNano20k)
 the MiSTeryNano was initially developed for. Unlike the Tang Nano 20k, the
 Tang Primer does not come with an internal SDRAM. Nor does the board
 come with HDMI or an SD card slot.
