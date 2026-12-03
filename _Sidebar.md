@@ -7,7 +7,12 @@
   * [MiSTle Mini20k](Boards_Mini20k)
 * [Cores](Cores)
   * [NanoMig](Cores_NanoMig)
+  * [MisteryNano](Cores_MisteryNano)
 * [Companion](Companion)
   * [BL616](Companion_BL616)
 
 ### [Peripherals](Peripherals)
+* [USB](Peripherals_USB)
+* [MIDI](Peripherals_MIDI)
+* [Classic Joysticks](Peripherals_ClassicJoysticks)
+* [Video](Peripherals_Video)
