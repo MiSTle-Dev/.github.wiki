@@ -14,3 +14,11 @@ the target device itself.
   - [PDP11 Nano](https://github.com/MiSTle-Dev/PDP2011Nano), DEC PDP11
 
 Many cores additionally need a [ROM to be installed](Cores_ROMs).
+
+## Installing cores
+
+How to install the core into the flash memory of your board depends on the FPGA vendor
+and the operating host PCs system that's being used.
+
+  - [Installing cores on Gowin FPGAs using a Linux PC](Cores_Installation_Gowin_Linux.md)
+  
